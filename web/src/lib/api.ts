@@ -3,20 +3,83 @@ import { supabase } from "./supabase";
 
 type ApiOptions = Omit<RequestInit, "headers"> & { headers?: Record<string, string> };
 
-export async function api<T>(path: string, options: ApiOptions = {}): Promise<T> {
-  const { data } = await supabase?.auth.getSession() ?? { data: { session: null } };
-  const token = data.session?.access_token;
-  const response = await fetch(`${config.apiBaseUrl}${path}`, {
-    ...options,
-    headers: {
-      "Content-Type": "application/json",
-      ...(token ? { Authorization: `Bearer ${token}` } : {}),
-      ...options.headers
-    }
-  });
-  const payload = await response.json().catch(() => ({}));
-  if (!response.ok) {
-    throw new Error(payload?.error?.message ?? `Request failed (${response.status})`);
+const CACHE_TTL = 30_000;
+const cache = new Map<string, { expires: number; value: unknown }>();
+const inFlight = new Map<string, Promise<unknown>>();
+
+function cacheKey(path: string) {
+  return path;
+}
+
+export function clearApiCache(prefix?: string) {
+  if (!prefix) {
+    cache.clear();
+    return;
   }
-  return payload.data as T;
+  for (const key of cache.keys()) {
+    if (key.startsWith(prefix)) cache.delete(key);
+  }
+}
+
+export async function api<T>(path: string, options: ApiOptions = {}): Promise<T> {
+  const method = (options.method ?? "GET").toUpperCase();
+  const key = cacheKey(path);
+
+  if (method === "GET") {
+    const cached = cache.get(key);
+    if (cached && cached.expires > Date.now()) return cached.value as T;
+    const pending = inFlight.get(key);
+    if (pending) return pending as Promise<T>;
+  }
+
+  const request = (async () => {
+    const { data, error: sessionError } = await supabase?.auth.getSession() ?? {
+      data: { session: null },
+      error: null,
+    };
+    if (sessionError) throw new Error(`Authentication session error: ${sessionError.message}`);
+
+    const headers = new Headers(options.headers);
+    if (!headers.has("Content-Type") && options.body) {
+      headers.set("Content-Type", "application/json");
+    }
+    if (data.session?.access_token) {
+      headers.set("Authorization", `Bearer ${data.session.access_token}`);
+    }
+
+    let response: Response;
+    try {
+      response = await fetch(`${config.apiBaseUrl}${path}`, {
+        ...options,
+        headers,
+        signal: options.signal ?? AbortSignal.timeout(15_000),
+      });
+    } catch (error) {
+      if (error instanceof DOMException && error.name === "TimeoutError") {
+        throw new Error("The server took too long to respond. Please try again.");
+      }
+      throw new Error("Unable to reach the AP ECET server. Check your connection and try again.");
+    }
+
+    const payload = await response.json().catch(() => ({}));
+    if (!response.ok) {
+      const message = payload?.error?.message ?? payload?.message ?? `Request failed (${response.status})`;
+      throw new Error(message);
+    }
+
+    const result = payload?.data as T;
+    if (method === "GET") {
+      cache.set(key, { expires: Date.now() + CACHE_TTL, value: result });
+    } else {
+      clearApiCache();
+    }
+    return result;
+  })();
+
+  if (method === "GET") inFlight.set(key, request);
+  try {
+    return await request;
+  } finally {
+    if (method === "GET") inFlight.delete(key);
+  }
 }
