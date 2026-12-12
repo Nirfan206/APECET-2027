@@ -1,0 +1,2898 @@
+{
+ "topics": [
+  {
+   "subject": "ENG",
+   "name": "Digital Electronics",
+   "questions": 6,
+   "declared_sessions": 4,
+   "first_pass": "14 Dec – 17 Dec",
+   "official_topics": "Number systems, logic gates, Boolean algebra, basic combinational circuits, flip-flops, counters and registers, additional combinational circuits",
+   "pdf_page": 7,
+   "sessions": [
+    {
+     "no": 1,
+     "text": "Number systems: binary, octal, decimal and hexadecimal conversions; 1's and 2's complement; signed numbers; binary arithmetic.",
+     "date": "2026-12-14"
+    },
+    {
+     "no": 2,
+     "text": "Logic gates: AND, OR, NOT, NAND, NOR, XOR, XNOR, universal gates, truth tables; Boolean algebra: laws, identities, De Morgan's theorems, simplification.",
+     "date": "2026-12-15"
+    },
+    {
+     "no": 3,
+     "text": "Basic combinational circuits: half/full adder and half/full subtractor; Flip-flops: SR, JK, D, T, truth tables, race-around, master-slave.",
+     "date": "2026-12-16"
+    },
+    {
+     "no": 4,
+     "text": "Counters and registers: asynchronous/synchronous, ring and Johnson counters, shift registers; Additional combinational circuits: multiplexer, demultiplexer, encoder, decoder.",
+     "date": "2026-12-17"
+    }
+   ]
+  },
+  {
+   "subject": "ENG",
+   "name": "Software Engineering",
+   "questions": 6,
+   "declared_sessions": 3,
+   "first_pass": "13 Feb – 16 Feb",
+   "official_topics": "Basics, software designs and life-cycle models, software project management, requirement analysis and specifications, design, coding, software testing, debugging, reliability, quality management and maintenance",
+   "pdf_page": 7,
+   "sessions": [
+    {
+     "no": 1,
+     "text": "Basics of software engineering; software designs and life-cycle models: waterfall, prototype, spiral, iterative, RAD; software project management: estimation, scheduling, risk.",
+     "date": "2027-02-13"
+    },
+    {
+     "no": 2,
+     "text": "Requirement analysis and specifications: functional and non-functional requirements, SRS; Design: modularity, cohesion, coupling, design tools; Coding: standards, reviews, documentation.",
+     "date": "2027-02-15"
+    },
+    {
+     "no": 3,
+     "text": "Software testing: unit, integration, system, acceptance, black-box and white-box; Debugging; Reliability; Quality management; Maintenance.",
+     "date": "2027-02-16"
+    }
+   ]
+  },
+  {
+   "subject": "ENG",
+   "name": "Computer Organisation and Microprocessors",
+   "questions": 8,
+   "declared_sessions": 7,
+   "first_pass": "1 Jan – 8 Jan",
+   "official_topics": "CPU organisation, information representation, arithmetic operations, memory organisation, I/O organisation, fundamentals of 8086 and advanced processors",
+   "pdf_page": 7,
+   "sessions": [
+    {
+     "no": 1,
+     "text": "CPU organisation: ALU, registers, control unit, buses, instruction cycle and basic CPU structure.",
+     "date": "2027-01-01"
+    },
+    {
+     "no": 2,
+     "text": "Information representation: number representation, signed numbers, fixed-point and floating-point formats.",
+     "date": "2027-01-02"
+    },
+    {
+     "no": 3,
+     "text": "Arithmetic operations: addition, subtraction, multiplication and division algorithms; numerical practice.",
+     "date": "2027-01-04"
+    },
+    {
+     "no": 4,
+     "text": "Memory organisation: memory hierarchy, RAM and ROM, cache memory, associative memory, interleaving.",
+     "date": "2027-01-05"
+    },
+    {
+     "no": 5,
+     "text": "I/O organisation: programmed I/O, interrupt-driven I/O, DMA and interfaces.",
+     "date": "2027-01-06"
+    },
+    {
+     "no": 6,
+     "text": "Fundamentals of 8086: architecture, register set, flags, pin functions, segmentation and memory addressing.",
+     "date": "2027-01-07"
+    },
+    {
+     "no": 7,
+     "text": "8086 addressing modes and instruction set; Advanced processors: 80286, 80386, 80486 and Pentium family overview.",
+     "date": "2027-01-08"
+    }
+   ]
+  },
+  {
+   "subject": "ENG",
+   "name": "Data Structures through C",
+   "questions": 10,
+   "declared_sessions": 7,
+   "first_pass": "18 Dec – 25 Dec",
+   "official_topics": "Introduction, searching and sorting, linked storage representation, linked lists, linear data structures, stacks, queues, non-linear data structures and trees",
+   "pdf_page": 8,
+   "sessions": [
+    {
+     "no": 1,
+     "text": "Introduction to data structures: definition, classification, abstract data types, basic operations; Searching: linear and binary search.",
+     "date": "2026-12-18"
+    },
+    {
+     "no": 2,
+     "text": "Sorting: bubble, selection, insertion, quick and merge sort with time complexity comparison.",
+     "date": "2026-12-19"
+    },
+    {
+     "no": 3,
+     "text": "Linked storage representation: nodes, pointers, dynamic memory; Linked lists: singly, doubly and circular; insertion, deletion and traversal.",
+     "date": "2026-12-21"
+    },
+    {
+     "no": 4,
+     "text": "Linear data structures: array and linked representation; Stacks: LIFO, push and pop, applications, infix-to-postfix, recursion.",
+     "date": "2026-12-22"
+    },
+    {
+     "no": 5,
+     "text": "Queues: FIFO, circular queue, deque, priority queue; insertion, deletion and applications.",
+     "date": "2026-12-23"
+    },
+    {
+     "no": 6,
+     "text": "Non-linear data structures: concept and examples; Trees: terminology, binary tree, representation, tree traversals.",
+     "date": "2026-12-24"
+    },
+    {
+     "no": 7,
+     "text": "Binary search tree: insertion, deletion, searching, height; mixed Data Structures MCQ practice.",
+     "date": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "subject": "ENG",
+   "name": "Computer Networks and Cyber Security",
+   "questions": 6,
+   "declared_sessions": 4,
+   "first_pass": "2 Feb – 5 Feb",
+   "official_topics": "Introduction to networks, LAN components and devices, topologies, OSI model, TCP/IP protocol suite, network addressing and subnetting, network protocols and management, encryption techniques, system security, threats and cybercrime",
+   "pdf_page": 8,
+   "sessions": [
+    {
+     "no": 1,
+     "text": "Introduction to networks; LAN components and devices; network topologies.",
+     "date": "2027-02-02"
+    },
+    {
+     "no": 2,
+     "text": "OSI reference model: seven layers and functions; TCP/IP protocol suite.",
+     "date": "2027-02-03"
+    },
+    {
+     "no": 3,
+     "text": "Network addressing and subnetting: IPv4 classes, subnet masks; Network protocols and management: HTTP, FTP, SMTP, DNS, DHCP, SNMP.",
+     "date": "2027-02-04"
+    },
+    {
+     "no": 4,
+     "text": "Encryption techniques: symmetric and asymmetric; System security: authentication, firewalls, antivirus; Threats and cybercrime: malware, phishing, DoS.",
+     "date": "2027-02-05"
+    }
+   ]
+  },
+  {
+   "subject": "ENG",
+   "name": "Operating Systems",
+   "questions": 10,
+   "declared_sessions": 7,
+   "first_pass": "11 Jan – 18 Jan",
+   "official_topics": "Introduction, process management, synchronisation and deadlocks, memory management, disk scheduling and file management",
+   "pdf_page": 8,
+   "sessions": [
+    {
+     "no": 1,
+     "text": "Introduction to operating systems: functions, types and structure.",
+     "date": "2027-01-11"
+    },
+    {
+     "no": 2,
+     "text": "Process management: process states, PCB, context switch, threads.",
+     "date": "2027-01-12"
+    },
+    {
+     "no": 3,
+     "text": "CPU scheduling algorithms: FCFS, SJF, priority, round robin; Gantt-chart numericals.",
+     "date": "2027-01-13"
+    },
+    {
+     "no": 4,
+     "text": "Synchronisation: critical section, semaphores, mutex, monitors, producer-consumer, reader-writer and dining-philosophers problems.",
+     "date": "2027-01-14"
+    },
+    {
+     "no": 5,
+     "text": "Deadlocks: conditions, prevention, avoidance (Banker's algorithm), detection and recovery.",
+     "date": "2027-01-15"
+    },
+    {
+     "no": 6,
+     "text": "Memory management: contiguous allocation, paging, segmentation, virtual memory, page replacement algorithms.",
+     "date": "2027-01-16"
+    },
+    {
+     "no": 7,
+     "text": "Disk scheduling: FCFS, SSTF, SCAN, C-SCAN, LOOK; File management: file concepts, allocation methods, directory structure.",
+     "date": "2027-01-18"
+    }
+   ]
+  },
+  {
+   "subject": "ENG",
+   "name": "DBMS",
+   "questions": 8,
+   "declared_sessions": 5,
+   "first_pass": "27 Jan – 1 Feb",
+   "official_topics": "DBMS and RDBMS concepts, SQL, PL/SQL basics, advanced PL/SQL, NoSQL and MongoDB",
+   "pdf_page": 9,
+   "sessions": [
+    {
+     "no": 1,
+     "text": "Concepts of DBMS and RDBMS: architecture, keys, integrity constraints, relational model, normalisation basics.",
+     "date": "2027-01-27"
+    },
+    {
+     "no": 2,
+     "text": "SQL: DDL, DML, DCL and TCL commands, constraints, SELECT queries, aggregate functions, GROUP BY.",
+     "date": "2027-01-28"
+    },
+    {
+     "no": 3,
+     "text": "SQL joins, sub-queries, views, indexes; PL/SQL basics: block structure, variables, control structures.",
+     "date": "2027-01-29"
+    },
+    {
+     "no": 4,
+     "text": "Advanced PL/SQL: cursors, procedures, functions, triggers, packages and exceptions.",
+     "date": "2027-01-30"
+    },
+    {
+     "no": 5,
+     "text": "NoSQL and MongoDB: document model, collections, CRUD operations; mixed DBMS MCQ practice.",
+     "date": "2027-02-01"
+    }
+   ]
+  },
+  {
+   "subject": "ENG",
+   "name": "Java Programming",
+   "questions": 10,
+   "declared_sessions": 7,
+   "first_pass": "19 Jan – 26 Jan",
+   "official_topics": "Basics and overloading, inheritance, overriding, interfaces and packages, streams and collections, exception handling, multithreaded programming, applets, AWT and event handling",
+   "pdf_page": 9,
+   "sessions": [
+    {
+     "no": 1,
+     "text": "Java basics: features, JVM, data types, operators, control statements, arrays, classes and objects; Overloading: method and constructor overloading.",
+     "date": "2027-01-19"
+    },
+    {
+     "no": 2,
+     "text": "Inheritance: types, super, final, abstract class; Overriding: method overriding and dynamic method dispatch.",
+     "date": "2027-01-20"
+    },
+    {
+     "no": 3,
+     "text": "Interfaces and packages: defining and implementing interfaces, creating and importing packages, access control.",
+     "date": "2027-01-21"
+    },
+    {
+     "no": 4,
+     "text": "Streams and collections: byte/character streams, file I/O, collection framework: List, Set, Map and iterators.",
+     "date": "2027-01-22"
+    },
+    {
+     "no": 5,
+     "text": "Exception handling: try, catch, finally, throw, throws, built-in and user-defined exceptions.",
+     "date": "2027-01-23"
+    },
+    {
+     "no": 6,
+     "text": "Multithreaded programming: thread life cycle, creating threads, priorities, synchronisation.",
+     "date": "2027-01-25"
+    },
+    {
+     "no": 7,
+     "text": "Applets: life cycle and applet tag; AWT: components, containers, layout managers; Event handling: delegation event model, listeners.",
+     "date": "2027-01-26"
+    }
+   ]
+  },
+  {
+   "subject": "ENG",
+   "name": "Web Technologies",
+   "questions": 8,
+   "declared_sessions": 5,
+   "first_pass": "8 Feb – 12 Feb",
+   "official_topics": "Web designing, HTML, style sheets, client-side scripting using JavaScript and jQuery, web servers and server-side scripting using PHP",
+   "pdf_page": 9,
+   "sessions": [
+    {
+     "no": 1,
+     "text": "Principles of web designing; HTML: tags, lists, tables, links, images, forms.",
+     "date": "2027-02-08"
+    },
+    {
+     "no": 2,
+     "text": "Style sheets (CSS): inline, internal, external, selectors, properties, box model.",
+     "date": "2027-02-09"
+    },
+    {
+     "no": 3,
+     "text": "Client-side scripting using JavaScript: variables, operators, functions, arrays, objects, DOM, events, form validation.",
+     "date": "2027-02-10"
+    },
+    {
+     "no": 4,
+     "text": "jQuery: selectors, events, effects, DOM manipulation basics.",
+     "date": "2027-02-11"
+    },
+    {
+     "no": 5,
+     "text": "Web servers and server-side scripting using PHP: web server concepts, PHP syntax, variables, arrays, functions, forms and sessions.",
+     "date": "2027-02-12"
+    }
+   ]
+  },
+  {
+   "subject": "ENG",
+   "name": "Big Data and Cloud Computing",
+   "questions": 6,
+   "declared_sessions": 3,
+   "first_pass": "17 Feb – 19 Feb",
+   "official_topics": "Data mining, data warehousing, big data, big data analytics, big data technologies and cloud computing",
+   "pdf_page": 9,
+   "sessions": [
+    {
+     "no": 1,
+     "text": "Data mining: concepts, tasks, techniques; Data warehousing: architecture, OLAP, ETL.",
+     "date": "2027-02-17"
+    },
+    {
+     "no": 2,
+     "text": "Big data: characteristics (the Vs), sources, types; Big data analytics: types and tools.",
+     "date": "2027-02-18"
+    },
+    {
+     "no": 3,
+     "text": "Big data technologies: Hadoop ecosystem, HDFS and MapReduce basics, NoSQL; Cloud computing: service models (IaaS, PaaS, SaaS), deployment models, virtualisation.",
+     "date": "2027-02-19"
+    }
+   ]
+  },
+  {
+   "subject": "ENG",
+   "name": "Android Programming",
+   "questions": 6,
+   "declared_sessions": 3,
+   "first_pass": "20 Feb – 23 Feb",
+   "official_topics": "Android basics, anatomy, components, activity life cycle, intents, user interface, layouts, UI controls, advanced concepts and database connectivity",
+   "pdf_page": 10,
+   "sessions": [
+    {
+     "no": 1,
+     "text": "Android basics and anatomy of an Android application; components; activity life cycle; intents.",
+     "date": "2027-02-20"
+    },
+    {
+     "no": 2,
+     "text": "User interface: layouts and UI controls (TextView, EditText, Button, ListView, etc.).",
+     "date": "2027-02-22"
+    },
+    {
+     "no": 3,
+     "text": "Advanced concepts and database connectivity: SQLite, content providers, services; mixed Android MCQ practice.",
+     "date": "2027-02-23"
+    }
+   ]
+  },
+  {
+   "subject": "ENG",
+   "name": "Internet of Things",
+   "questions": 8,
+   "declared_sessions": 4,
+   "first_pass": "24 Feb – 27 Feb",
+   "official_topics": "Introduction, data protocols, communication technologies, WSN, IoT applications, automation, healthcare, smart homes, smart cities, smart classrooms, smart energy, smart factories and smart transportation",
+   "pdf_page": 10,
+   "sessions": [
+    {
+     "no": 1,
+     "text": "Introduction to IoT: definition, characteristics, architecture; IoT data protocols: MQTT, CoAP and others.",
+     "date": "2027-02-24"
+    },
+    {
+     "no": 2,
+     "text": "Communication technologies: Zigbee, Bluetooth, NFC, RFID, IEEE 802.15.4; Wireless sensor networks (WSN): architecture and applications.",
+     "date": "2027-02-25"
+    },
+    {
+     "no": 3,
+     "text": "IoT applications: automation, healthcare, smart homes.",
+     "date": "2027-02-26"
+    },
+    {
+     "no": 4,
+     "text": "Smart cities, smart classrooms, smart energy, smart factories and smart transportation.",
+     "date": "2027-02-27"
+    }
+   ]
+  },
+  {
+   "subject": "ENG",
+   "name": "Python Programming",
+   "questions": 8,
+   "declared_sessions": 5,
+   "first_pass": "26 Dec – 31 Dec",
+   "official_topics": "Introduction, control flow and loops, functions and arrays, data structures, object-oriented programming, file handling and exception handling",
+   "pdf_page": 10,
+   "sessions": [
+    {
+     "no": 1,
+     "text": "Introduction to Python: syntax, data types, operators; Control flow and loops: if/elif/else, for, while, break, continue.",
+     "date": "2026-12-26"
+    },
+    {
+     "no": 2,
+     "text": "Functions: arguments, return values, lambda, scope; Arrays: Python lists/array module and indexing.",
+     "date": "2026-12-28"
+    },
+    {
+     "no": 3,
+     "text": "Data structures: list, tuple, set, dictionary, string operations and methods.",
+     "date": "2026-12-29"
+    },
+    {
+     "no": 4,
+     "text": "Object-oriented programming: classes, objects, constructors, inheritance, polymorphism, encapsulation.",
+     "date": "2026-12-30"
+    },
+    {
+     "no": 5,
+     "text": "File handling: open, read, write, modes; Exception handling: try, except, else, finally, raise.",
+     "date": "2026-12-31"
+    }
+   ]
+  },
+  {
+   "subject": "MATH",
+   "name": "Partial Fractions",
+   "questions": 2,
+   "declared_sessions": 2,
+   "first_pass": "14 Dec – 15 Dec",
+   "official_topics": "Proper rational fractions, linear factors and repeated linear factors",
+   "pdf_page": 11,
+   "sessions": [
+    {
+     "no": 1,
+     "text": "Proper and improper rational fractions; partial fractions with linear factors; worked problems.",
+     "date": "2026-12-14"
+    },
+    {
+     "no": 2,
+     "text": "Partial fractions with repeated linear factors; mixed problems and MCQs.",
+     "date": "2026-12-15"
+    }
+   ]
+  },
+  {
+   "subject": "MATH",
+   "name": "Matrices",
+   "questions": 5,
+   "declared_sessions": 6,
+   "first_pass": "16 Dec – 23 Dec",
+   "official_topics": "Definition, types, algebra, transpose, symmetric and skew-symmetric matrices, determinants, minors, cofactors, Laplace expansion, determinant properties, singular and non-singular matrices, adjoint, inverse, Cramer's rule and matrix inversion method",
+   "pdf_page": 11,
+   "sessions": [
+    {
+     "no": 1,
+     "text": "Definition and types of matrices; algebra: equality, addition, subtraction, scalar and matrix multiplication; transpose.",
+     "date": "2026-12-16"
+    },
+    {
+     "no": 2,
+     "text": "Symmetric and skew-symmetric matrices; determinants; minors and cofactors.",
+     "date": "2026-12-17"
+    },
+    {
+     "no": 3,
+     "text": "Laplace expansion; properties of determinants.",
+     "date": "2026-12-18"
+    },
+    {
+     "no": 4,
+     "text": "Singular and non-singular matrices; adjoint; inverse of a matrix.",
+     "date": "2026-12-21"
+    },
+    {
+     "no": 5,
+     "text": "Cramer's rule for linear equations; consistency.",
+     "date": "2026-12-22"
+    },
+    {
+     "no": 6,
+     "text": "Matrix inversion method for linear equations; mixed Matrices practice.",
+     "date": "2026-12-23"
+    }
+   ]
+  },
+  {
+   "subject": "MATH",
+   "name": "Trigonometry",
+   "questions": 10,
+   "declared_sessions": 9,
+   "first_pass": "24 Dec – 5 Jan",
+   "official_topics": "Properties, compound angles, multiple and submultiple angles, transformations, trigonometric equations and inverse trigonometric functions",
+   "pdf_page": 11,
+   "sessions": [
+    {
+     "no": 1,
+     "text": "Properties of trigonometric functions: ratios, signs, allied angles, standard values, identities.",
+     "date": "2026-12-24"
+    },
+    {
+     "no": 2,
+     "text": "Compound angles I: sin/cos/tan of (A plus/minus B).",
+     "date": "2026-12-25"
+    },
+    {
+     "no": 3,
+     "text": "Compound angles II: identities and conditional identities; mixed problems.",
+     "date": "2026-12-28"
+    },
+    {
+     "no": 4,
+     "text": "Multiple angles: 2A and 3A formulae.",
+     "date": "2026-12-29"
+    },
+    {
+     "no": 5,
+     "text": "Submultiple angles: A/2 formulae; problems.",
+     "date": "2026-12-30"
+    },
+    {
+     "no": 6,
+     "text": "Transformations: sum/difference to product and product to sum.",
+     "date": "2026-12-31"
+    },
+    {
+     "no": 7,
+     "text": "Trigonometric equations: general and principal solutions.",
+     "date": "2027-01-01"
+    },
+    {
+     "no": 8,
+     "text": "Inverse trigonometric functions I: principal values and properties.",
+     "date": "2027-01-04"
+    },
+    {
+     "no": 9,
+     "text": "Inverse trigonometric functions II; mixed Trigonometry practice.",
+     "date": "2027-01-05"
+    }
+   ]
+  },
+  {
+   "subject": "MATH",
+   "name": "Complex Numbers",
+   "questions": 2,
+   "declared_sessions": 2,
+   "first_pass": "6 Jan – 7 Jan",
+   "official_topics": "Definition, modulus, conjugate, amplitude, arithmetic operations, polar form and exponential/Euler form",
+   "pdf_page": 12,
+   "sessions": [
+    {
+     "no": 1,
+     "text": "Definition, powers of i, modulus, conjugate, amplitude; arithmetic operations on complex numbers.",
+     "date": "2027-01-06"
+    },
+    {
+     "no": 2,
+     "text": "Polar form and exponential (Euler) form; conversions; mixed problems.",
+     "date": "2027-01-07"
+    }
+   ]
+  },
+  {
+   "subject": "MATH",
+   "name": "Analytical Geometry",
+   "questions": 6,
+   "declared_sessions": 5,
+   "first_pass": "8 Jan – 14 Jan",
+   "official_topics": "Circles, equations of circles, centre and radius, parabola, ellipse and hyperbola",
+   "pdf_page": 12,
+   "sessions": [
+    {
+     "no": 1,
+     "text": "Circles: equation of a circle with given centre and radius.",
+     "date": "2027-01-08"
+    },
+    {
+     "no": 2,
+     "text": "Circles: general equation, circle on a diameter, finding centre and radius.",
+     "date": "2027-01-11"
+    },
+    {
+     "no": 3,
+     "text": "Parabola: standard forms, vertex, focus, directrix, latus rectum.",
+     "date": "2027-01-12"
+    },
+    {
+     "no": 4,
+     "text": "Ellipse: standard forms, foci, eccentricity, axes, latus rectum.",
+     "date": "2027-01-13"
+    },
+    {
+     "no": 5,
+     "text": "Hyperbola: standard forms, foci, eccentricity; mixed Analytical Geometry practice.",
+     "date": "2027-01-14"
+    }
+   ]
+  },
+  {
+   "subject": "MATH",
+   "name": "Differentiation and Applications",
+   "questions": 10,
+   "declared_sessions": 9,
+   "first_pass": "15 Jan – 27 Jan",
+   "official_topics": "Limits, standard limits, first principles, standard derivatives, chain rule, parametric and implicit differentiation, logarithmic differentiation, second derivatives and partial derivatives; applications: tangents, normals, velocity, acceleration, rates, increasing/decreasing functions, maxima, minima and measurement errors",
+   "pdf_page": 12,
+   "sessions": [
+    {
+     "no": 1,
+     "text": "Limits and standard limits.",
+     "date": "2027-01-15"
+    },
+    {
+     "no": 2,
+     "text": "Differentiation from first principles; standard derivatives and basic rules.",
+     "date": "2027-01-18"
+    },
+    {
+     "no": 3,
+     "text": "Sum, product and quotient rules; standard derivatives practice.",
+     "date": "2027-01-19"
+    },
+    {
+     "no": 4,
+     "text": "Chain rule; derivatives of trigonometric, inverse and exponential functions.",
+     "date": "2027-01-20"
+    },
+    {
+     "no": 5,
+     "text": "Parametric and implicit differentiation.",
+     "date": "2027-01-21"
+    },
+    {
+     "no": 6,
+     "text": "Logarithmic differentiation; second-order derivatives.",
+     "date": "2027-01-22"
+    },
+    {
+     "no": 7,
+     "text": "Partial derivatives.",
+     "date": "2027-01-25"
+    },
+    {
+     "no": 8,
+     "text": "Applications I: tangents and normals; velocity, acceleration and rates of change.",
+     "date": "2027-01-26"
+    },
+    {
+     "no": 9,
+     "text": "Applications II: increasing/decreasing functions; maxima and minima; errors in measurement.",
+     "date": "2027-01-27"
+    }
+   ]
+  },
+  {
+   "subject": "MATH",
+   "name": "Integration and Applications",
+   "questions": 8,
+   "declared_sessions": 8,
+   "first_pass": "28 Jan – 8 Feb",
+   "official_topics": "Indefinite integrals, standard forms, decomposition, substitution, quadratic factors, integration by parts, definite integrals and properties",
+   "pdf_page": 13,
+   "sessions": [
+    {
+     "no": 1,
+     "text": "Indefinite integrals; standard forms and basic rules.",
+     "date": "2027-01-28"
+    },
+    {
+     "no": 2,
+     "text": "Integration by decomposition (splitting the integrand).",
+     "date": "2027-01-29"
+    },
+    {
+     "no": 3,
+     "text": "Integration by substitution.",
+     "date": "2027-02-01"
+    },
+    {
+     "no": 4,
+     "text": "Integration involving quadratic factors (reducible and irreducible).",
+     "date": "2027-02-02"
+    },
+    {
+     "no": 5,
+     "text": "Integration by parts I.",
+     "date": "2027-02-03"
+    },
+    {
+     "no": 6,
+     "text": "Integration by parts II; mixed indefinite-integral practice.",
+     "date": "2027-02-04"
+    },
+    {
+     "no": 7,
+     "text": "Definite integrals: evaluation and standard problems.",
+     "date": "2027-02-05"
+    },
+    {
+     "no": 8,
+     "text": "Properties of definite integrals; mixed Integration practice.",
+     "date": "2027-02-08"
+    }
+   ]
+  },
+  {
+   "subject": "MATH",
+   "name": "Differential Equations",
+   "questions": 7,
+   "declared_sessions": 5,
+   "first_pass": "9 Feb – 15 Feb",
+   "official_topics": "Definition, order, degree, formation, variable-separable equations and first-order linear equations of the form dy/dx + Py = Q",
+   "pdf_page": 13,
+   "sessions": [
+    {
+     "no": 1,
+     "text": "Definition, order and degree of a differential equation.",
+     "date": "2027-02-09"
+    },
+    {
+     "no": 2,
+     "text": "Formation of differential equations by eliminating arbitrary constants.",
+     "date": "2027-02-10"
+    },
+    {
+     "no": 3,
+     "text": "Variable-separable equations I.",
+     "date": "2027-02-11"
+    },
+    {
+     "no": 4,
+     "text": "Variable-separable equations II; mixed problems.",
+     "date": "2027-02-12"
+    },
+    {
+     "no": 5,
+     "text": "First-order linear equations dy/dx + Py = Q: integrating factor and solution.",
+     "date": "2027-02-15"
+    }
+   ]
+  },
+  {
+   "subject": "PHY",
+   "name": "Units and Dimensions",
+   "questions": 2,
+   "declared_sessions": 2,
+   "first_pass": "14 Dec – 16 Dec",
+   "official_topics": "Physical quantities, fundamental and derived units, SI units, dimensions and dimensional analysis",
+   "pdf_page": 14,
+   "sessions": [
+    {
+     "no": 1,
+     "text": "Physical quantities; fundamental and derived units; SI system; multiples and sub-multiples; definitions and SI units.",
+     "date": "2026-12-14"
+    },
+    {
+     "no": 2,
+     "text": "Dimensions and dimensional formulae; dimensional equations: checking, deriving, unit conversion; limitations.",
+     "date": "2026-12-16"
+    }
+   ]
+  },
+  {
+   "subject": "PHY",
+   "name": "Elements of Vectors",
+   "questions": 4,
+   "declared_sessions": 4,
+   "first_pass": "18 Dec – 28 Dec",
+   "official_topics": "Scalars and vectors, representation, types, triangle and parallelogram laws, resolution, products",
+   "pdf_page": 14,
+   "sessions": [
+    {
+     "no": 1,
+     "text": "Scalars and vectors; graphical representation; types of vectors.",
+     "date": "2026-12-18"
+    },
+    {
+     "no": 2,
+     "text": "Addition of vectors: triangle law, parallelogram law, resultant and its cases; numericals.",
+     "date": "2026-12-22"
+    },
+    {
+     "no": 3,
+     "text": "Resolution of vectors; components; unit vectors.",
+     "date": "2026-12-24"
+    },
+    {
+     "no": 4,
+     "text": "Scalar (dot) and vector (cross) products; applications.",
+     "date": "2026-12-28"
+    }
+   ]
+  },
+  {
+   "subject": "PHY",
+   "name": "Kinematics",
+   "questions": 2,
+   "declared_sessions": 2,
+   "first_pass": "30 Dec – 1 Jan",
+   "official_topics": "Equations of motion, acceleration due to gravity, free fall, motion under gravity",
+   "pdf_page": 14,
+   "sessions": [
+    {
+     "no": 1,
+     "text": "Displacement, velocity, acceleration; equations of motion; numerical problems.",
+     "date": "2026-12-30"
+    },
+    {
+     "no": 2,
+     "text": "Acceleration due to gravity; free fall; motion under gravity; numerical problems.",
+     "date": "2027-01-01"
+    }
+   ]
+  },
+  {
+   "subject": "PHY",
+   "name": "Work, Power and Energy",
+   "questions": 4,
+   "declared_sessions": 3,
+   "first_pass": "5 Jan – 11 Jan",
+   "official_topics": "Work, power, energy, potential and kinetic energy, conservation of energy",
+   "pdf_page": 14,
+   "sessions": [
+    {
+     "no": 1,
+     "text": "Work, power and energy: definitions, units and formulae.",
+     "date": "2027-01-05"
+    },
+    {
+     "no": 2,
+     "text": "Potential energy and kinetic energy: expressions and examples.",
+     "date": "2027-01-07"
+    },
+    {
+     "no": 3,
+     "text": "Conservation of energy; numerical problems and applications.",
+     "date": "2027-01-11"
+    }
+   ]
+  },
+  {
+   "subject": "PHY",
+   "name": "Acoustics",
+   "questions": 5,
+   "declared_sessions": 4,
+   "first_pass": "13 Jan – 21 Jan",
+   "official_topics": "Sound, musical sound and noise, noise pollution, beats, echo, Doppler effect, reverberation, Sabine's formula",
+   "pdf_page": 14,
+   "sessions": [
+    {
+     "no": 1,
+     "text": "Wave motion and sound: longitudinal and transverse waves, characteristics of sound.",
+     "date": "2027-01-13"
+    },
+    {
+     "no": 2,
+     "text": "Musical sound and noise; noise pollution and control.",
+     "date": "2027-01-15"
+    },
+    {
+     "no": 3,
+     "text": "Beats and echo; Doppler effect: cases and applications.",
+     "date": "2027-01-19"
+    },
+    {
+     "no": 4,
+     "text": "Reverberation; Sabine's formula; acoustics of buildings; numericals.",
+     "date": "2027-01-21"
+    }
+   ]
+  },
+  {
+   "subject": "PHY",
+   "name": "Heat",
+   "questions": 5,
+   "declared_sessions": 4,
+   "first_pass": "25 Jan – 2 Feb",
+   "official_topics": "Expansion of gases, Boyle's law, absolute temperature, Charles' law, ideal gas equation, universal gas constant",
+   "pdf_page": 15,
+   "sessions": [
+    {
+     "no": 1,
+     "text": "Heat and temperature; temperature scales; expansion of solids, liquids and gases.",
+     "date": "2027-01-25"
+    },
+    {
+     "no": 2,
+     "text": "Boyle's law; absolute temperature scale; Charles' law.",
+     "date": "2027-01-27"
+    },
+    {
+     "no": 3,
+     "text": "Ideal gas equation; universal gas constant; numerical problems.",
+     "date": "2027-01-29"
+    },
+    {
+     "no": 4,
+     "text": "Mixed Heat numerical practice and definitions.",
+     "date": "2027-02-02"
+    }
+   ]
+  },
+  {
+   "subject": "PHY",
+   "name": "Modern Physics",
+   "questions": 3,
+   "declared_sessions": 3,
+   "first_pass": "4 Feb – 10 Feb",
+   "official_topics": "Photoelectric effect, optical fibres, superconductivity",
+   "pdf_page": 15,
+   "sessions": [
+    {
+     "no": 1,
+     "text": "Photoelectric effect: laws and Einstein's photoelectric equation; applications.",
+     "date": "2027-02-04"
+    },
+    {
+     "no": 2,
+     "text": "Optical fibres: principle (total internal reflection), types, applications.",
+     "date": "2027-02-08"
+    },
+    {
+     "no": 3,
+     "text": "Superconductivity: properties, types and applications.",
+     "date": "2027-02-10"
+    }
+   ]
+  },
+  {
+   "subject": "CHEM",
+   "name": "Atomic Structure",
+   "questions": 3,
+   "declared_sessions": 3,
+   "first_pass": "15 Dec – 21 Dec",
+   "official_topics": "Fundamental particles, Bohr's theory, quantum numbers, Aufbau, Hund's and Pauli's principles, electronic configuration, orbitals",
+   "pdf_page": 16,
+   "sessions": [
+    {
+     "no": 1,
+     "text": "Fundamental particles; Bohr's theory; quantum numbers.",
+     "date": "2026-12-15"
+    },
+    {
+     "no": 2,
+     "text": "Aufbau principle; Hund's rule; Pauli's exclusion principle; electronic configurations.",
+     "date": "2026-12-17"
+    },
+    {
+     "no": 3,
+     "text": "Shapes of s, p and d orbitals; mixed Atomic Structure practice.",
+     "date": "2026-12-21"
+    }
+   ]
+  },
+  {
+   "subject": "CHEM",
+   "name": "Chemical Bonding",
+   "questions": 2,
+   "declared_sessions": 2,
+   "first_pass": "23 Dec – 25 Dec",
+   "official_topics": "Types of bonds, ionic and covalent bonding and their characteristics",
+   "pdf_page": 16,
+   "sessions": [
+    {
+     "no": 1,
+     "text": "Types of chemical bonds; ionic bonding using NaCl; characteristics of ionic compounds.",
+     "date": "2026-12-23"
+    },
+    {
+     "no": 2,
+     "text": "Covalent bonding using H2, O2 and N2; characteristics of covalent compounds.",
+     "date": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "subject": "CHEM",
+   "name": "Solutions",
+   "questions": 3,
+   "declared_sessions": 3,
+   "first_pass": "29 Dec – 4 Jan",
+   "official_topics": "Classification, concentration terms, mole concept, molarity, normality, equivalent weight, numericals",
+   "pdf_page": 16,
+   "sessions": [
+    {
+     "no": 1,
+     "text": "Classification of solutions; solute and solvent; concentration; mole concept.",
+     "date": "2026-12-29"
+    },
+    {
+     "no": 2,
+     "text": "Molarity and normality; equivalent weight; numerical problems.",
+     "date": "2026-12-31"
+    },
+    {
+     "no": 3,
+     "text": "Molality, mole fraction, ppm; mixed numerical practice.",
+     "date": "2027-01-04"
+    }
+   ]
+  },
+  {
+   "subject": "CHEM",
+   "name": "Acids and Bases",
+   "questions": 2,
+   "declared_sessions": 2,
+   "first_pass": "6 Jan – 8 Jan",
+   "official_topics": "Acid-base theories, ionic product of water, pH, buffers",
+   "pdf_page": 16,
+   "sessions": [
+    {
+     "no": 1,
+     "text": "Arrhenius, Bronsted-Lowry and Lewis theories; ionic product of water; pH and pOH.",
+     "date": "2027-01-06"
+    },
+    {
+     "no": 2,
+     "text": "pH numerical problems; buffer solutions.",
+     "date": "2027-01-08"
+    }
+   ]
+  },
+  {
+   "subject": "CHEM",
+   "name": "Electrochemistry",
+   "questions": 3,
+   "declared_sessions": 3,
+   "first_pass": "12 Jan – 18 Jan",
+   "official_topics": "Conductors, electrolytes, electrolysis, galvanic cell, EMF and applications",
+   "pdf_page": 16,
+   "sessions": [
+    {
+     "no": 1,
+     "text": "Conductors and insulators; electrolytes; electrolysis.",
+     "date": "2027-01-12"
+    },
+    {
+     "no": 2,
+     "text": "Faraday's laws; numerical problems.",
+     "date": "2027-01-14"
+    },
+    {
+     "no": 3,
+     "text": "Galvanic cell: cell representation, EMF and applications.",
+     "date": "2027-01-18"
+    }
+   ]
+  },
+  {
+   "subject": "CHEM",
+   "name": "Water Technology",
+   "questions": 3,
+   "declared_sessions": 3,
+   "first_pass": "20 Jan – 26 Jan",
+   "official_topics": "Hard and soft water, hardness, units, softening methods, ion exchange",
+   "pdf_page": 17,
+   "sessions": [
+    {
+     "no": 1,
+     "text": "Soft and hard water; causes and types of hardness; disadvantages of hard water.",
+     "date": "2027-01-20"
+    },
+    {
+     "no": 2,
+     "text": "Degree and units of hardness; numericals; softening methods.",
+     "date": "2027-01-22"
+    },
+    {
+     "no": 3,
+     "text": "Ion exchange process; other treatment methods; mixed practice.",
+     "date": "2027-01-26"
+    }
+   ]
+  },
+  {
+   "subject": "CHEM",
+   "name": "Corrosion",
+   "questions": 2,
+   "declared_sessions": 2,
+   "first_pass": "28 Jan – 1 Feb",
+   "official_topics": "Factors influencing corrosion, electrochemical theory, rusting, prevention by coating and cathodic protection",
+   "pdf_page": 17,
+   "sessions": [
+    {
+     "no": 1,
+     "text": "Corrosion: factors, electrochemical theory, composition, stress and concentration cells, rusting mechanism.",
+     "date": "2027-01-28"
+    },
+    {
+     "no": 2,
+     "text": "Prevention of corrosion: coatings and cathodic protection.",
+     "date": "2027-02-01"
+    }
+   ]
+  },
+  {
+   "subject": "CHEM",
+   "name": "Polymers",
+   "questions": 4,
+   "declared_sessions": 4,
+   "first_pass": "3 Feb – 11 Feb",
+   "official_topics": "Polymerisation and its types, plastics, rubbers, fibres, reactions and uses",
+   "pdf_page": 17,
+   "sessions": [
+    {
+     "no": 1,
+     "text": "Polymers and polymerisation; types: addition and condensation polymerisation.",
+     "date": "2027-02-03"
+    },
+    {
+     "no": 2,
+     "text": "Plastics: thermoplastics and thermosetting plastics; properties and uses.",
+     "date": "2027-02-05"
+    },
+    {
+     "no": 3,
+     "text": "Rubbers: natural rubber, vulcanisation, synthetic rubbers.",
+     "date": "2027-02-09"
+    },
+    {
+     "no": 4,
+     "text": "Fibres and other polymers; reactions, monomers and uses; mixed practice.",
+     "date": "2027-02-11"
+    }
+   ]
+  },
+  {
+   "subject": "CHEM",
+   "name": "Fuels",
+   "questions": 1,
+   "declared_sessions": 1,
+   "first_pass": "12 Feb – 12 Feb",
+   "official_topics": "Definition, formation, composition and uses of fuels; biogas",
+   "pdf_page": 17,
+   "sessions": [
+    {
+     "no": 1,
+     "text": "Definition, formation, composition and uses of fuels; calorific value; biogas.",
+     "date": "2027-02-12"
+    }
+   ]
+  },
+  {
+   "subject": "CHEM",
+   "name": "Environmental Chemistry",
+   "questions": 2,
+   "declared_sessions": 2,
+   "first_pass": "15 Feb – 16 Feb",
+   "official_topics": "Environmental pollution, pollutants, greenhouse effect, ozone depletion, acid rain, control measures",
+   "pdf_page": 17,
+   "sessions": [
+    {
+     "no": 1,
+     "text": "Environmental pollution: air and water pollutants, sources and effects.",
+     "date": "2027-02-15"
+    },
+    {
+     "no": 2,
+     "text": "Greenhouse effect, global warming, ozone depletion, acid rain; control measures.",
+     "date": "2027-02-16"
+    }
+   ]
+  }
+ ],
+ "days": [
+  {
+   "date": "2026-12-12",
+   "weekday": "Sat",
+   "load": "D",
+   "pdf_page": 19,
+   "week": null,
+   "phase": "Diagnostic",
+   "eng": "DIAGNOSTIC DAY 1. DIAGNOSTIC TEST 1 (06:30-08:00): 100 mixed questions in 90 minutes, attempted cold: 50 Engineering + 25 Mathematics + 25 Physics/Chemistry. 08:00-09:00: mark the paper; set up three notebooks (Error notebook, Formula/Concept notebook, Short-notes notebook).",
+   "math": "Mathematics. Analyse the 25 Mathematics questions: tag every wrong or guessed answer by topic (of the 8 topics) and error type (concept / calculation / silly / time). Rank the 8 topics by weakness.",
+   "sci": "Physics/Chemistry. Analyse the 25 Physics/Chemistry questions by unit (7 Physics and 10 Chemistry units); mark weak units; start the formula notebook.",
+   "source": "T-BITS",
+   "target": "Baseline scores by section; 3 notebooks ready; 5+ errors logged. Rev: 8:30–8:45 PM notebooks check."
+  },
+  {
+   "date": "2026-12-13",
+   "weekday": "Sun",
+   "load": "D",
+   "pdf_page": 19,
+   "week": null,
+   "phase": "Diagnostic",
+   "eng": "TEST DAY. DIAGNOSTIC TEST 2 (09:00-10:00): 50 questions in 60 minutes: Mathematics 25, Physics 12, Chemistry 13. 13:00-15:00 analyse accuracy and weak areas; 15:00-17:00 error correction for the 5 weakest topics; 19:00-20:00 finalise the preparation routine and plan Week 1 (14-20 Dec). Syllabus coverage starts Monday 14 December.",
+   "math": null,
+   "sci": null,
+   "source": "T-BITS",
+   "target": "Accuracy and weak-area analysis; routine finalised."
+  },
+  {
+   "date": "2026-12-14",
+   "weekday": "Mon",
+   "load": "H",
+   "pdf_page": 20,
+   "week": 1,
+   "phase": "Phase 1 – Foundation and basic concepts",
+   "eng": "Digital Electronics: Number systems: binary, octal, decimal and hexadecimal conversions; 1's and 2's complement; signed numbers; binary arithmetic.",
+   "math": "Partial Fractions: Proper and improper rational fractions; partial fractions with linear factors; worked problems.",
+   "sci": "Physics: Units and Dimensions: Physical quantities; fundamental and derived units; SI system; multiples and sub-multiples; definitions and SI units.",
+   "source": "E-DE, M-PF, P-U",
+   "target": "Target: 25 Eng MCQs, 20 Maths problems, 15 Sci MCQs; accuracy 75%+. Rev: 15 min recall of diagnostic results; error notebook: 5+ mistakes"
+  },
+  {
+   "date": "2026-12-15",
+   "weekday": "Tue",
+   "load": "M",
+   "pdf_page": 20,
+   "week": 1,
+   "phase": "Phase 1 – Foundation and basic concepts",
+   "eng": "Digital Electronics: Logic gates: AND, OR, NOT, NAND, NOR, XOR, XNOR, universal gates, truth tables; Boolean algebra: laws, identities, De Morgan's theorems, simplification.",
+   "math": "Partial Fractions: Partial fractions with repeated linear factors; mixed problems and MCQs.",
+   "sci": "Chemistry: Atomic Structure: Fundamental particles; Bohr's theory; quantum numbers.",
+   "source": "E-DE, M-PF, C-AS",
+   "target": "Target: 20 Eng MCQs, 15 Maths problems, 15 Sci MCQs; accuracy 70%+. Rev: 15 min recall of DE; error notebook: 5+ mistakes"
+  },
+  {
+   "date": "2026-12-16",
+   "weekday": "Wed",
+   "load": "H",
+   "pdf_page": 20,
+   "week": 1,
+   "phase": "Phase 1 – Foundation and basic concepts",
+   "eng": "Digital Electronics: Basic combinational circuits: half/full adder and half/full subtractor; Flip-flops: SR, JK, D, T, truth tables, race-around, master-slave.",
+   "math": "Matrices: Definition and types of matrices; algebra: equality, addition, subtraction, scalar and matrix multiplication; transpose.",
+   "sci": "Physics: Units and Dimensions: Dimensions and dimensional formulae; dimensional equations: checking, deriving, unit conversion; limitations.",
+   "source": "E-DE, M-MAT, P-U",
+   "target": "Target: 25 Eng MCQs, 20 Maths problems, 15 Sci MCQs; accuracy 75%+. Rev: 15 min recall of DE; error notebook: 5+ mistakes"
+  },
+  {
+   "date": "2026-12-17",
+   "weekday": "Thu",
+   "load": "M",
+   "pdf_page": 20,
+   "week": 1,
+   "phase": "Phase 1 – Foundation and basic concepts",
+   "eng": "Digital Electronics: Counters and registers: asynchronous/synchronous, ring and Johnson counters, shift registers; Additional combinational circuits: multiplexer, demultiplexer, encoder, decoder.",
+   "math": "Matrices: Symmetric and skew-symmetric matrices; determinants; minors and cofactors.",
+   "sci": "Chemistry: Atomic Structure: Aufbau principle; Hund's rule; Pauli's exclusion principle; electronic configurations.",
+   "source": "E-DE, M-MAT, C-AS",
+   "target": "Target: 20 Eng MCQs, 15 Maths problems, 15 Sci MCQs; accuracy 70%+. Rev: 15 min recall of DE; error notebook: 5+ mistakes"
+  },
+  {
+   "date": "2026-12-18",
+   "weekday": "Fri",
+   "load": "H",
+   "pdf_page": 20,
+   "week": 1,
+   "phase": "Phase 1 – Foundation and basic concepts",
+   "eng": "Data Structures through C: Introduction to data structures: definition, classification, abstract data types, basic operations; Searching: linear and binary search.",
+   "math": "Matrices: Laplace expansion; properties of determinants.",
+   "sci": "Physics: Elements of Vectors: Scalars and vectors; graphical representation; types of vectors.",
+   "source": "E-DS, M-MAT, P-V",
+   "target": "Target: 25 Eng MCQs, 20 Maths problems, 15 Sci MCQs; accuracy 75%+. Rev: 15 min recall of DE; error notebook: 5+ mistakes"
+  },
+  {
+   "date": "2026-12-19",
+   "weekday": "Sat",
+   "load": "P",
+   "pdf_page": 20,
+   "week": 1,
+   "phase": "Phase 1 – Foundation and basic concepts",
+   "eng": "Data Structures through C: Sorting: bubble, selection, insertion, quick and merge sort with time complexity comparison.",
+   "math": "Weekly mixed practice: 20 problems from this week's topics (PF, Matrices); re-solve the week's errors.",
+   "sci": "Physics: Weekly mixed MCQ set on this week's Physics (Units, Vectors); 8 MCQs; error repair. Chemistry: Weekly mixed MCQ set on this week's Chemistry (Atomic); 7 MCQs; error repair.",
+   "source": "E-DS, M-BITS, P-BITS, C-BITS",
+   "target": "Target: 20 Eng MCQs, 20 Maths problems, 15 Sci MCQs; accuracy 70%+. Rev: 15 min recall of DS; error notebook: 5+ mistakes; weekly audit"
+  },
+  {
+   "date": "2026-12-20",
+   "weekday": "Sun",
+   "load": "T",
+   "pdf_page": 20,
+   "week": 1,
+   "phase": "Phase 1 – Foundation and basic concepts",
+   "eng": "TEST DAY – NO NEW SYLLABUS. PYQ Practice 1: 40 questions in 40 minutes (Engineering 20 · Maths 10 · Physics 5 · Chemistry 5). 9:00 AM start. Paper: T-AP18 (real paper) - attempt only questions on topics already covered; skip the rest. Syllabus covered so far: Engineering: DE, DS (part); Mathematics: PF, Matrices (part); Physics: Units, Vectors (part); Chemistry: Atomic (part). 9:00–12:00 test · 1:00–3:00 PM analysis · 3:00–5:00 PM error correction · 7:00–8:00 PM weekly planning.",
+   "math": null,
+   "sci": null,
+   "source": "T-AP18 (real paper)",
+   "target": "One sitting. Record score, accuracy and time per section. Rev: update error notebook."
+  },
+  {
+   "date": "2026-12-21",
+   "weekday": "Mon",
+   "load": "H",
+   "pdf_page": 21,
+   "week": 2,
+   "phase": "Phase 1 – Foundation and basic concepts",
+   "eng": "Data Structures through C: Linked storage representation: nodes, pointers, dynamic memory; Linked lists: singly, doubly and circular; insertion, deletion and traversal.",
+   "math": "Matrices: Singular and non-singular matrices; adjoint; inverse of a matrix.",
+   "sci": "Chemistry: Atomic Structure: Shapes of s, p and d orbitals; mixed Atomic Structure practice.",
+   "source": "E-DS, M-MAT, C-AS",
+   "target": "Target: 25 Eng MCQs, 20 Maths problems, 15 Sci MCQs; accuracy 75%+. Rev: 15 min recall of DS; error notebook: 5+ mistakes"
+  },
+  {
+   "date": "2026-12-22",
+   "weekday": "Tue",
+   "load": "M",
+   "pdf_page": 21,
+   "week": 2,
+   "phase": "Phase 1 – Foundation and basic concepts",
+   "eng": "Data Structures through C: Linear data structures: array and linked representation; Stacks: LIFO, push and pop, applications, infix-to-postfix, recursion.",
+   "math": "Matrices: Cramer's rule for linear equations; consistency.",
+   "sci": "Physics: Elements of Vectors: Addition of vectors: triangle law, parallelogram law, resultant and its cases; numericals.",
+   "source": "E-DS, M-MAT, P-V",
+   "target": "Target: 20 Eng MCQs, 15 Maths problems, 15 Sci MCQs; accuracy 70%+. Rev: 15 min recall of DS; 7-day recall: DE; error notebook: 5+ mistakes"
+  },
+  {
+   "date": "2026-12-23",
+   "weekday": "Wed",
+   "load": "H",
+   "pdf_page": 21,
+   "week": 2,
+   "phase": "Phase 1 – Foundation and basic concepts",
+   "eng": "Data Structures through C: Queues: FIFO, circular queue, deque, priority queue; insertion, deletion and applications.",
+   "math": "Matrices: Matrix inversion method for linear equations; mixed Matrices practice.",
+   "sci": "Chemistry: Chemical Bonding: Types of chemical bonds; ionic bonding using NaCl; characteristics of ionic compounds.",
+   "source": "E-DS, M-MAT, C-CB",
+   "target": "Target: 25 Eng MCQs, 20 Maths problems, 15 Sci MCQs; accuracy 75%+. Rev: 15 min recall of DS; 7-day recall: DE; error notebook: 5+ mistakes"
+  },
+  {
+   "date": "2026-12-24",
+   "weekday": "Thu",
+   "load": "M",
+   "pdf_page": 21,
+   "week": 2,
+   "phase": "Phase 1 – Foundation and basic concepts",
+   "eng": "Data Structures through C: Non-linear data structures: concept and examples; Trees: terminology, binary tree, representation, tree traversals.",
+   "math": "Trigonometry: Properties of trigonometric functions: ratios, signs, allied angles, standard values, identities.",
+   "sci": "Physics: Elements of Vectors: Resolution of vectors; components; unit vectors.",
+   "source": "E-DS, M-TRI, P-V",
+   "target": "Target: 20 Eng MCQs, 15 Maths problems, 15 Sci MCQs; accuracy 70%+. Rev: 15 min recall of DS; 7-day recall: DE; error notebook: 5+ mistakes"
+  },
+  {
+   "date": "2026-12-25",
+   "weekday": "Fri",
+   "load": "H",
+   "pdf_page": 21,
+   "week": 2,
+   "phase": "Phase 1 – Foundation and basic concepts",
+   "eng": "Data Structures through C: Binary search tree: insertion, deletion, searching, height; mixed Data Structures MCQ practice.",
+   "math": "Trigonometry: Compound angles I: sin/cos/tan of (A plus/minus B).",
+   "sci": "Chemistry: Chemical Bonding: Covalent bonding using H2, O2 and N2; characteristics of covalent compounds.",
+   "source": "E-DS, M-TRI, C-CB",
+   "target": "Target: 25 Eng MCQs, 20 Maths problems, 15 Sci MCQs; accuracy 75%+. Rev: 15 min recall of DS; 7-day recall: DE; error notebook: 5+ mistakes"
+  },
+  {
+   "date": "2026-12-26",
+   "weekday": "Sat",
+   "load": "P",
+   "pdf_page": 21,
+   "week": 2,
+   "phase": "Phase 1 – Foundation and basic concepts",
+   "eng": "Python Programming: Introduction to Python: syntax, data types, operators; Control flow and loops: if/elif/else, for, while, break, continue.",
+   "math": "Weekly mixed practice: 20 problems from this week's topics (Matrices, Trig); re-solve the week's errors.",
+   "sci": "Physics: Weekly mixed MCQ set on this week's Physics (Vectors); 8 MCQs; error repair. Chemistry: Weekly mixed MCQ set on this week's Chemistry (Atomic, Bonding); 7 MCQs; error repair.",
+   "source": "E-PY, M-BITS, P-BITS, C-BITS",
+   "target": "Target: 20 Eng MCQs, 20 Maths problems, 15 Sci MCQs; accuracy 70%+. Rev: 15 min recall of DS; 7-day recall: DS; error notebook: 5+ mistakes; weekly audit"
+  },
+  {
+   "date": "2026-12-27",
+   "weekday": "Sun",
+   "load": "T",
+   "pdf_page": 21,
+   "week": 2,
+   "phase": "Phase 1 – Foundation and basic concepts",
+   "eng": "TEST DAY – NO NEW SYLLABUS. PYQ Practice 2: 60 questions in 55 minutes (Engineering 30 · Maths 15 · Physics 8 · Chemistry 7). 9:00 AM start. Paper: T-AP19 (real paper) - attempt only questions on topics already covered; skip the rest. Syllabus covered so far: Engineering: DE, DS, Python (part); Mathematics: PF, Matrices, Trig (part); Physics: Units, Vectors (part); Chemistry: Atomic, Bonding. 9:00–12:00 test · 1:00–3:00 PM analysis · 3:00–5:00 PM error correction · 7:00–8:00 PM weekly planning.",
+   "math": null,
+   "sci": null,
+   "source": "T-AP19 (real paper)",
+   "target": "One sitting. Record score, accuracy and time per section. Rev: update error notebook."
+  },
+  {
+   "date": "2026-12-28",
+   "weekday": "Mon",
+   "load": "H",
+   "pdf_page": 22,
+   "week": 3,
+   "phase": "Phase 1 – Foundation and basic concepts",
+   "eng": "Python Programming: Functions: arguments, return values, lambda, scope; Arrays: Python lists/array module and indexing.",
+   "math": "Trigonometry: Compound angles II: identities and conditional identities; mixed problems.",
+   "sci": "Physics: Elements of Vectors: Scalar (dot) and vector (cross) products; applications.",
+   "source": "E-PY, M-TRI, P-V",
+   "target": "Target: 25 Eng MCQs, 20 Maths problems, 15 Sci MCQs; accuracy 75%+. Rev: 15 min recall of Python; 7-day recall: DS; error notebook: 5+ mistakes"
+  },
+  {
+   "date": "2026-12-29",
+   "weekday": "Tue",
+   "load": "M",
+   "pdf_page": 22,
+   "week": 3,
+   "phase": "Phase 1 – Foundation and basic concepts",
+   "eng": "Python Programming: Data structures: list, tuple, set, dictionary, string operations and methods.",
+   "math": "Trigonometry: Multiple angles: 2A and 3A formulae.",
+   "sci": "Chemistry: Solutions: Classification of solutions; solute and solvent; concentration; mole concept.",
+   "source": "E-PY, M-TRI, C-SOL",
+   "target": "Target: 20 Eng MCQs, 15 Maths problems, 15 Sci MCQs; accuracy 70%+. Rev: 15 min recall of Python; 7-day recall: DS; error notebook: 5+ mistakes"
+  },
+  {
+   "date": "2026-12-30",
+   "weekday": "Wed",
+   "load": "H",
+   "pdf_page": 22,
+   "week": 3,
+   "phase": "Phase 1 – Foundation and basic concepts",
+   "eng": "Python Programming: Object-oriented programming: classes, objects, constructors, inheritance, polymorphism, encapsulation.",
+   "math": "Trigonometry: Submultiple angles: A/2 formulae; problems.",
+   "sci": "Physics: Kinematics: Displacement, velocity, acceleration; equations of motion; numerical problems.",
+   "source": "E-PY, M-TRI, P-K",
+   "target": "Target: 25 Eng MCQs, 20 Maths problems, 15 Sci MCQs; accuracy 75%+. Rev: 15 min recall of Python; 7-day recall: DS; error notebook: 5+ mistakes"
+  },
+  {
+   "date": "2026-12-31",
+   "weekday": "Thu",
+   "load": "M",
+   "pdf_page": 22,
+   "week": 3,
+   "phase": "Phase 1 – Foundation and basic concepts",
+   "eng": "Python Programming: File handling: open, read, write, modes; Exception handling: try, except, else, finally, raise.",
+   "math": "Trigonometry: Transformations: sum/difference to product and product to sum.",
+   "sci": "Chemistry: Solutions: Molarity and normality; equivalent weight; numerical problems.",
+   "source": "E-PY, M-TRI, C-SOL",
+   "target": "Target: 20 Eng MCQs, 15 Maths problems, 15 Sci MCQs; accuracy 70%+. Rev: 15 min recall of Python; 7-day recall: DS; error notebook: 5+ mistakes"
+  },
+  {
+   "date": "2027-01-01",
+   "weekday": "Fri",
+   "load": "H",
+   "pdf_page": 22,
+   "week": 3,
+   "phase": "Phase 1 – Foundation and basic concepts",
+   "eng": "Computer Organisation and Microprocessors: CPU organisation: ALU, registers, control unit, buses, instruction cycle and basic CPU structure.",
+   "math": "Trigonometry: Trigonometric equations: general and principal solutions.",
+   "sci": "Physics: Kinematics: Acceleration due to gravity; free fall; motion under gravity; numerical problems.",
+   "source": "E-CO, M-TRI, P-K",
+   "target": "Target: 25 Eng MCQs, 20 Maths problems, 15 Sci MCQs; accuracy 75%+. Rev: 15 min recall of Python; 7-day recall: DS; error notebook: 5+ mistakes"
+  },
+  {
+   "date": "2027-01-02",
+   "weekday": "Sat",
+   "load": "P",
+   "pdf_page": 22,
+   "week": 3,
+   "phase": "Phase 1 – Foundation and basic concepts",
+   "eng": "Computer Organisation and Microprocessors: Information representation: number representation, signed numbers, fixed-point and floating-point formats.",
+   "math": "Weekly mixed practice: 20 problems from this week's topics (Trig); re-solve the week's errors.",
+   "sci": "Physics: Weekly mixed MCQ set on this week's Physics (Vectors, Kinematics); 8 MCQs; error repair. Chemistry: Weekly mixed MCQ set on this week's Chemistry (Solutions); 7 MCQs; error repair.",
+   "source": "E-CO, M-BITS, P-BITS, C-BITS",
+   "target": "Target: 20 Eng MCQs, 20 Maths problems, 15 Sci MCQs; accuracy 70%+. Rev: 15 min recall of COM; 7-day recall: DS; error notebook: 5+ mistakes; weekly audit"
+  },
+  {
+   "date": "2027-01-03",
+   "weekday": "Sun",
+   "load": "T",
+   "pdf_page": 22,
+   "week": 3,
+   "phase": "Phase 1 – Foundation and basic concepts",
+   "eng": "TEST DAY – NO NEW SYLLABUS. PYQ Practice 3: 80 questions in 75 minutes (Engineering 40 · Maths 20 · Physics 10 · Chemistry 10). 9:00 AM start. Paper: T-AP20 (real paper) - attempt only questions on topics already covered; skip the rest. Syllabus covered so far: Engineering: DE, DS, Python, COM (part); Mathematics: PF, Matrices, Trig (part); Physics: Units, Vectors, Kinematics; Chemistry: Atomic, Bonding, Solutions (part). 9:00–12:00 test · 1:00–3:00 PM analysis · 3:00–5:00 PM error correction · 7:00–8:00 PM weekly planning.",
+   "math": null,
+   "sci": null,
+   "source": "T-AP20 (real paper)",
+   "target": "One sitting. Record score, accuracy and time per section. Rev: update error notebook."
+  },
+  {
+   "date": "2027-01-04",
+   "weekday": "Mon",
+   "load": "H",
+   "pdf_page": 23,
+   "week": 4,
+   "phase": "Phase 1 – Foundation and basic concepts",
+   "eng": "Computer Organisation and Microprocessors: Arithmetic operations: addition, subtraction, multiplication and division algorithms; numerical practice.",
+   "math": "Trigonometry: Inverse trigonometric functions I: principal values and properties.",
+   "sci": "Chemistry: Solutions: Molality, mole fraction, ppm; mixed numerical practice.",
+   "source": "E-CO, M-TRI, C-SOL",
+   "target": "Target: 25 Eng MCQs, 20 Maths problems, 15 Sci MCQs; accuracy 75%+. Rev: 15 min recall of COM; 7-day recall: Python; error notebook: 5+ mistakes"
+  },
+  {
+   "date": "2027-01-05",
+   "weekday": "Tue",
+   "load": "M",
+   "pdf_page": 23,
+   "week": 4,
+   "phase": "Phase 1 – Foundation and basic concepts",
+   "eng": "Computer Organisation and Microprocessors: Memory organisation: memory hierarchy, RAM and ROM, cache memory, associative memory, interleaving.",
+   "math": "Trigonometry: Inverse trigonometric functions II; mixed Trigonometry practice.",
+   "sci": "Physics: Work, Power and Energy: Work, power and energy: definitions, units and formulae.",
+   "source": "E-CO, M-TRI, P-W",
+   "target": "Target: 20 Eng MCQs, 15 Maths problems, 15 Sci MCQs; accuracy 70%+. Rev: 15 min recall of COM; 7-day recall: Python; error notebook: 5+ mistakes"
+  },
+  {
+   "date": "2027-01-06",
+   "weekday": "Wed",
+   "load": "H",
+   "pdf_page": 23,
+   "week": 4,
+   "phase": "Phase 1 – Foundation and basic concepts",
+   "eng": "Computer Organisation and Microprocessors: I/O organisation: programmed I/O, interrupt-driven I/O, DMA and interfaces.",
+   "math": "Complex Numbers: Definition, powers of i, modulus, conjugate, amplitude; arithmetic operations on complex numbers.",
+   "sci": "Chemistry: Acids and Bases: Arrhenius, Bronsted-Lowry and Lewis theories; ionic product of water; pH and pOH.",
+   "source": "E-CO, M-CPLX, C-AB",
+   "target": "Target: 25 Eng MCQs, 20 Maths problems, 15 Sci MCQs; accuracy 75%+. Rev: 15 min recall of COM; 7-day recall: Python; error notebook: 5+ mistakes"
+  },
+  {
+   "date": "2027-01-07",
+   "weekday": "Thu",
+   "load": "M",
+   "pdf_page": 23,
+   "week": 4,
+   "phase": "Phase 1 – Foundation and basic concepts",
+   "eng": "Computer Organisation and Microprocessors: Fundamentals of 8086: architecture, register set, flags, pin functions, segmentation and memory addressing.",
+   "math": "Complex Numbers: Polar form and exponential (Euler) form; conversions; mixed problems.",
+   "sci": "Physics: Work, Power and Energy: Potential energy and kinetic energy: expressions and examples.",
+   "source": "E-CO, E-8086, M-CPLX, P-W",
+   "target": "Target: 20 Eng MCQs, 15 Maths problems, 15 Sci MCQs; accuracy 70%+. Rev: 15 min recall of COM; 7-day recall: Python; error notebook: 5+ mistakes"
+  },
+  {
+   "date": "2027-01-08",
+   "weekday": "Fri",
+   "load": "H",
+   "pdf_page": 23,
+   "week": 4,
+   "phase": "Phase 1 – Foundation and basic concepts",
+   "eng": "Computer Organisation and Microprocessors: 8086 addressing modes and instruction set; Advanced processors: 80286, 80386, 80486 and Pentium family overview.",
+   "math": "Analytical Geometry: Circles: equation of a circle with given centre and radius.",
+   "sci": "Chemistry: Acids and Bases: pH numerical problems; buffer solutions.",
+   "source": "E-CO, E-8086, M-GEO, C-AB",
+   "target": "Target: 25 Eng MCQs, 20 Maths problems, 15 Sci MCQs; accuracy 75%+. Rev: 15 min recall of COM; 7-day recall: Python; error notebook: 5+ mistakes"
+  },
+  {
+   "date": "2027-01-09",
+   "weekday": "Sat",
+   "load": "R",
+   "pdf_page": 23,
+   "week": 4,
+   "phase": "Phase 1 – Foundation and basic concepts",
+   "eng": "Engineering (revision): Phase consolidation: revise DE, DS, Python, COM using one-page notes; 30 timed MCQs on these subjects; re-solve all logged errors.",
+   "math": "Revision: Mathematics formulae covered so far (formula notebook); 20 mixed problems; re-solve logged errors.",
+   "sci": "Physics: Revision: Physics formulae and definitions so far; 10 MCQs. Chemistry: Revision: Chemistry definitions and reactions so far; 10 MCQs.",
+   "source": "E-MIX, M-BITS, P-BITS, C-BITS",
+   "target": "Target: 30 Eng MCQs, 20 Maths problems, 20 Sci MCQs; accuracy 75%+. Rev: 15 min recall of COM; 7-day recall: COM; error notebook: 5+ mistakes; weekly audit"
+  },
+  {
+   "date": "2027-01-10",
+   "weekday": "Sun",
+   "load": "T",
+   "pdf_page": 23,
+   "week": 4,
+   "phase": "Phase 1 – Foundation and basic concepts",
+   "eng": "TEST DAY – NO NEW SYLLABUS. PYQ Practice 4: 100 questions in 90 minutes (Engineering 50 · Maths 25 · Physics 13 · Chemistry 12). 9:00 AM start. Paper: T-AP21 (real paper) - attempt only questions on topics already covered; skip the rest. Syllabus covered so far: Engineering: DE, DS, Python, COM; Mathematics: PF, Matrices, Trig, Complex, Geometry (part); Physics: Units, Vectors, Kinematics, WPE (part); Chemistry: Atomic, Bonding, Solutions, Acids-Bases. 9:00–12:00 test · 1:00–3:00 PM analysis · 3:00–5:00 PM error correction · 7:00–8:00 PM weekly planning.",
+   "math": null,
+   "sci": null,
+   "source": "T-AP21 (real paper)",
+   "target": "One sitting. Record score, accuracy and time per section. Rev: update error notebook."
+  },
+  {
+   "date": "2027-01-11",
+   "weekday": "Mon",
+   "load": "H",
+   "pdf_page": 24,
+   "week": 5,
+   "phase": "Phase 2 – Core syllabus coverage",
+   "eng": "Operating Systems: Introduction to operating systems: functions, types and structure.",
+   "math": "Analytical Geometry: Circles: general equation, circle on a diameter, finding centre and radius.",
+   "sci": "Physics: Work, Power and Energy: Conservation of energy; numerical problems and applications.",
+   "source": "E-OS, M-GEO, P-W",
+   "target": "Target: 25 Eng MCQs, 20 Maths problems, 15 Sci MCQs; accuracy 75%+. Rev: 15 min recall of all Engineering; 7-day recall: COM; error notebook: 5+ mistakes"
+  },
+  {
+   "date": "2027-01-12",
+   "weekday": "Tue",
+   "load": "M",
+   "pdf_page": 24,
+   "week": 5,
+   "phase": "Phase 2 – Core syllabus coverage",
+   "eng": "Operating Systems: Process management: process states, PCB, context switch, threads.",
+   "math": "Analytical Geometry: Parabola: standard forms, vertex, focus, directrix, latus rectum.",
+   "sci": "Chemistry: Electrochemistry: Conductors and insulators; electrolytes; electrolysis.",
+   "source": "E-OS, M-GEO, C-EC",
+   "target": "Target: 20 Eng MCQs, 15 Maths problems, 15 Sci MCQs; accuracy 70%+. Rev: 15 min recall of OS; 7-day recall: COM; error notebook: 5+ mistakes"
+  },
+  {
+   "date": "2027-01-13",
+   "weekday": "Wed",
+   "load": "H",
+   "pdf_page": 24,
+   "week": 5,
+   "phase": "Phase 2 – Core syllabus coverage",
+   "eng": "Operating Systems: CPU scheduling algorithms: FCFS, SJF, priority, round robin; Gantt-chart numericals.",
+   "math": "Analytical Geometry: Ellipse: standard forms, foci, eccentricity, axes, latus rectum.",
+   "sci": "Physics: Acoustics: Wave motion and sound: longitudinal and transverse waves, characteristics of sound.",
+   "source": "E-OS, M-GEO, P-A",
+   "target": "Target: 25 Eng MCQs, 20 Maths problems, 15 Sci MCQs; accuracy 75%+. Rev: 15 min recall of OS; 7-day recall: COM; error notebook: 5+ mistakes"
+  },
+  {
+   "date": "2027-01-14",
+   "weekday": "Thu",
+   "load": "M",
+   "pdf_page": 24,
+   "week": 5,
+   "phase": "Phase 2 – Core syllabus coverage",
+   "eng": "Operating Systems: Synchronisation: critical section, semaphores, mutex, monitors, producer-consumer, reader-writer and dining-philosophers problems.",
+   "math": "Analytical Geometry: Hyperbola: standard forms, foci, eccentricity; mixed Analytical Geometry practice.",
+   "sci": "Chemistry: Electrochemistry: Faraday's laws; numerical problems.",
+   "source": "E-OS, M-GEO, C-EC",
+   "target": "Target: 20 Eng MCQs, 15 Maths problems, 15 Sci MCQs; accuracy 70%+. Rev: 15 min recall of OS; 7-day recall: COM; error notebook: 5+ mistakes"
+  },
+  {
+   "date": "2027-01-15",
+   "weekday": "Fri",
+   "load": "H",
+   "pdf_page": 24,
+   "week": 5,
+   "phase": "Phase 2 – Core syllabus coverage",
+   "eng": "Operating Systems: Deadlocks: conditions, prevention, avoidance (Banker's algorithm), detection and recovery.",
+   "math": "Differentiation and Applications: Limits and standard limits.",
+   "sci": "Physics: Acoustics: Musical sound and noise; noise pollution and control.",
+   "source": "E-OS, M-DIFF, P-A",
+   "target": "Target: 25 Eng MCQs, 20 Maths problems, 15 Sci MCQs; accuracy 75%+. Rev: 15 min recall of OS; 7-day recall: COM; error notebook: 5+ mistakes"
+  },
+  {
+   "date": "2027-01-16",
+   "weekday": "Sat",
+   "load": "P",
+   "pdf_page": 24,
+   "week": 5,
+   "phase": "Phase 2 – Core syllabus coverage",
+   "eng": "Operating Systems: Memory management: contiguous allocation, paging, segmentation, virtual memory, page replacement algorithms.",
+   "math": "Weekly mixed practice: 20 problems from this week's topics (Geometry, Diff); re-solve the week's errors.",
+   "sci": "Physics: Weekly mixed MCQ set on this week's Physics (WPE, Acoustics); 8 MCQs; error repair. Chemistry: Weekly mixed MCQ set on this week's Chemistry (Electrochem); 7 MCQs; error repair.",
+   "source": "E-OS, M-BITS, P-BITS, C-BITS",
+   "target": "Target: 20 Eng MCQs, 20 Maths problems, 15 Sci MCQs; accuracy 70%+. Rev: 15 min recall of OS; 7-day recall: COM; error notebook: 5+ mistakes; weekly audit"
+  },
+  {
+   "date": "2027-01-17",
+   "weekday": "Sun",
+   "load": "T",
+   "pdf_page": 24,
+   "week": 5,
+   "phase": "Phase 2 – Core syllabus coverage",
+   "eng": "TEST DAY – NO NEW SYLLABUS. PYQ Practice 5: 100 questions in 90 minutes (Engineering 50 · Maths 25 · Physics 13 · Chemistry 12). 9:00 AM start. Paper: T-AP22 (real paper) - attempt only questions on topics already covered; skip the rest. Syllabus covered so far: Engineering: DE, DS, Python, COM, OS (part); Mathematics: PF, Matrices, Trig, Complex, Geometry, Diff (part); Physics: Units, Vectors, Kinematics, WPE, Acoustics (part); Chemistry: Atomic, Bonding, Solutions, Acids-Bases, Electrochem (part). 9:00–12:00 test · 1:00–3:00 PM analysis · 3:00–5:00 PM error correction · 7:00–8:00 PM weekly planning.",
+   "math": null,
+   "sci": null,
+   "source": "T-AP22 (real paper)",
+   "target": "One sitting. Record score, accuracy and time per section. Rev: update error notebook."
+  },
+  {
+   "date": "2027-01-18",
+   "weekday": "Mon",
+   "load": "H",
+   "pdf_page": 25,
+   "week": 6,
+   "phase": "Phase 2 – Core syllabus coverage",
+   "eng": "Operating Systems: Disk scheduling: FCFS, SSTF, SCAN, C-SCAN, LOOK; File management: file concepts, allocation methods, directory structure.",
+   "math": "Differentiation and Applications: Differentiation from first principles; standard derivatives and basic rules.",
+   "sci": "Chemistry: Electrochemistry: Galvanic cell: cell representation, EMF and applications.",
+   "source": "E-OS, M-DIFF, C-EC",
+   "target": "Target: 25 Eng MCQs, 20 Maths problems, 15 Sci MCQs; accuracy 75%+. Rev: 15 min recall of OS; 7-day recall: all Engineering; error notebook: 5+ mistakes"
+  },
+  {
+   "date": "2027-01-19",
+   "weekday": "Tue",
+   "load": "M",
+   "pdf_page": 25,
+   "week": 6,
+   "phase": "Phase 2 – Core syllabus coverage",
+   "eng": "Java Programming: Java basics: features, JVM, data types, operators, control statements, arrays, classes and objects; Overloading: method and constructor overloading.",
+   "math": "Differentiation and Applications: Sum, product and quotient rules; standard derivatives practice.",
+   "sci": "Physics: Acoustics: Beats and echo; Doppler effect: cases and applications.",
+   "source": "E-JAVA, M-DIFF, P-A",
+   "target": "Target: 20 Eng MCQs, 15 Maths problems, 15 Sci MCQs; accuracy 70%+. Rev: 15 min recall of OS; 7-day recall: OS; error notebook: 5+ mistakes"
+  },
+  {
+   "date": "2027-01-20",
+   "weekday": "Wed",
+   "load": "H",
+   "pdf_page": 25,
+   "week": 6,
+   "phase": "Phase 2 – Core syllabus coverage",
+   "eng": "Java Programming: Inheritance: types, super, final, abstract class; Overriding: method overriding and dynamic method dispatch.",
+   "math": "Differentiation and Applications: Chain rule; derivatives of trigonometric, inverse and exponential functions.",
+   "sci": "Chemistry: Water Technology: Soft and hard water; causes and types of hardness; disadvantages of hard water.",
+   "source": "E-JAVA, M-DIFF, C-WT",
+   "target": "Target: 25 Eng MCQs, 20 Maths problems, 15 Sci MCQs; accuracy 75%+. Rev: 15 min recall of Java; 7-day recall: OS; error notebook: 5+ mistakes"
+  },
+  {
+   "date": "2027-01-21",
+   "weekday": "Thu",
+   "load": "M",
+   "pdf_page": 25,
+   "week": 6,
+   "phase": "Phase 2 – Core syllabus coverage",
+   "eng": "Java Programming: Interfaces and packages: defining and implementing interfaces, creating and importing packages, access control.",
+   "math": "Differentiation and Applications: Parametric and implicit differentiation.",
+   "sci": "Physics: Acoustics: Reverberation; Sabine's formula; acoustics of buildings; numericals.",
+   "source": "E-JAVA, M-DIFF, P-A",
+   "target": "Target: 20 Eng MCQs, 15 Maths problems, 15 Sci MCQs; accuracy 70%+. Rev: 15 min recall of Java; 7-day recall: OS; error notebook: 5+ mistakes"
+  },
+  {
+   "date": "2027-01-22",
+   "weekday": "Fri",
+   "load": "H",
+   "pdf_page": 25,
+   "week": 6,
+   "phase": "Phase 2 – Core syllabus coverage",
+   "eng": "Java Programming: Streams and collections: byte/character streams, file I/O, collection framework: List, Set, Map and iterators.",
+   "math": "Differentiation and Applications: Logarithmic differentiation; second-order derivatives.",
+   "sci": "Chemistry: Water Technology: Degree and units of hardness; numericals; softening methods.",
+   "source": "E-JAVA, M-DIFF, C-WT",
+   "target": "Target: 25 Eng MCQs, 20 Maths problems, 15 Sci MCQs; accuracy 75%+. Rev: 15 min recall of Java; 7-day recall: OS; error notebook: 5+ mistakes"
+  },
+  {
+   "date": "2027-01-23",
+   "weekday": "Sat",
+   "load": "P",
+   "pdf_page": 25,
+   "week": 6,
+   "phase": "Phase 2 – Core syllabus coverage",
+   "eng": "Java Programming: Exception handling: try, catch, finally, throw, throws, built-in and user-defined exceptions.",
+   "math": "Weekly mixed practice: 20 problems from this week's topics (Diff); re-solve the week's errors.",
+   "sci": "Physics: Weekly mixed MCQ set on this week's Physics (Acoustics); 8 MCQs; error repair. Chemistry: Weekly mixed MCQ set on this week's Chemistry (Electrochem, Water); 7 MCQs; error repair.",
+   "source": "E-JAVA, M-BITS, P-BITS, C-BITS",
+   "target": "Target: 20 Eng MCQs, 20 Maths problems, 15 Sci MCQs; accuracy 70%+. Rev: 15 min recall of Java; 7-day recall: OS; error notebook: 5+ mistakes; weekly audit"
+  },
+  {
+   "date": "2027-01-24",
+   "weekday": "Sun",
+   "load": "T",
+   "pdf_page": 25,
+   "week": 6,
+   "phase": "Phase 2 – Core syllabus coverage",
+   "eng": "TEST DAY – NO NEW SYLLABUS. PYQ Practice 6: 120 questions in 110 minutes (Engineering 60 · Maths 30 · Physics 15 · Chemistry 15). 9:00 AM start. Paper: T-TS22 (real paper) - attempt only questions on topics already covered; skip the rest. Syllabus covered so far: Engineering: DE, DS, Python, COM, OS, Java (part); Mathematics: PF, Matrices, Trig, Complex, Geometry, Diff (part); Physics: Units, Vectors, Kinematics, WPE, Acoustics; Chemistry: Atomic, Bonding, Solutions, Acids-Bases, Electrochem, Water (part). 9:00–12:00 test · 1:00–3:00 PM analysis · 3:00–5:00 PM error correction · 7:00–8:00 PM weekly planning.",
+   "math": null,
+   "sci": null,
+   "source": "T-TS22 (real paper)",
+   "target": "One sitting. Record score, accuracy and time per section. Rev: update error notebook."
+  },
+  {
+   "date": "2027-01-25",
+   "weekday": "Mon",
+   "load": "H",
+   "pdf_page": 26,
+   "week": 7,
+   "phase": "Phase 2 – Core syllabus coverage",
+   "eng": "Java Programming: Multithreaded programming: thread life cycle, creating threads, priorities, synchronisation.",
+   "math": "Differentiation and Applications: Partial derivatives.",
+   "sci": "Physics: Heat: Heat and temperature; temperature scales; expansion of solids, liquids and gases.",
+   "source": "E-JAVA, M-DIFF, P-H",
+   "target": "Target: 25 Eng MCQs, 20 Maths problems, 15 Sci MCQs; accuracy 75%+. Rev: 15 min recall of Java; 7-day recall: OS; error notebook: 5+ mistakes"
+  },
+  {
+   "date": "2027-01-26",
+   "weekday": "Tue",
+   "load": "M",
+   "pdf_page": 26,
+   "week": 7,
+   "phase": "Phase 2 – Core syllabus coverage",
+   "eng": "Java Programming: Applets: life cycle and applet tag; AWT: components, containers, layout managers; Event handling: delegation event model, listeners.",
+   "math": "Differentiation and Applications: Applications I: tangents and normals; velocity, acceleration and rates of change.",
+   "sci": "Chemistry: Water Technology: Ion exchange process; other treatment methods; mixed practice.",
+   "source": "E-JAVA, M-DIFF, C-WT",
+   "target": "Target: 20 Eng MCQs, 15 Maths problems, 15 Sci MCQs; accuracy 70%+. Rev: 15 min recall of Java; 7-day recall: OS; error notebook: 5+ mistakes"
+  },
+  {
+   "date": "2027-01-27",
+   "weekday": "Wed",
+   "load": "H",
+   "pdf_page": 26,
+   "week": 7,
+   "phase": "Phase 2 – Core syllabus coverage",
+   "eng": "DBMS: Concepts of DBMS and RDBMS: architecture, keys, integrity constraints, relational model, normalisation basics.",
+   "math": "Differentiation and Applications: Applications II: increasing/decreasing functions; maxima and minima; errors in measurement.",
+   "sci": "Physics: Heat: Boyle's law; absolute temperature scale; Charles' law.",
+   "source": "E-DBMS, M-DIFF, P-H",
+   "target": "Target: 25 Eng MCQs, 20 Maths problems, 15 Sci MCQs; accuracy 75%+. Rev: 15 min recall of Java; 7-day recall: Java; error notebook: 5+ mistakes"
+  },
+  {
+   "date": "2027-01-28",
+   "weekday": "Thu",
+   "load": "M",
+   "pdf_page": 26,
+   "week": 7,
+   "phase": "Phase 2 – Core syllabus coverage",
+   "eng": "DBMS: SQL: DDL, DML, DCL and TCL commands, constraints, SELECT queries, aggregate functions, GROUP BY.",
+   "math": "Integration and Applications: Indefinite integrals; standard forms and basic rules.",
+   "sci": "Chemistry: Corrosion: Corrosion: factors, electrochemical theory, composition, stress and concentration cells, rusting mechanism.",
+   "source": "E-DBMS, M-INT, C-COR",
+   "target": "Target: 20 Eng MCQs, 15 Maths problems, 15 Sci MCQs; accuracy 70%+. Rev: 15 min recall of DBMS; 7-day recall: Java; error notebook: 5+ mistakes"
+  },
+  {
+   "date": "2027-01-29",
+   "weekday": "Fri",
+   "load": "H",
+   "pdf_page": 26,
+   "week": 7,
+   "phase": "Phase 2 – Core syllabus coverage",
+   "eng": "DBMS: SQL joins, sub-queries, views, indexes; PL/SQL basics: block structure, variables, control structures.",
+   "math": "Integration and Applications: Integration by decomposition (splitting the integrand).",
+   "sci": "Physics: Heat: Ideal gas equation; universal gas constant; numerical problems.",
+   "source": "E-DBMS, M-INT, P-H",
+   "target": "Target: 25 Eng MCQs, 20 Maths problems, 15 Sci MCQs; accuracy 75%+. Rev: 15 min recall of DBMS; 7-day recall: Java; error notebook: 5+ mistakes"
+  },
+  {
+   "date": "2027-01-30",
+   "weekday": "Sat",
+   "load": "P",
+   "pdf_page": 26,
+   "week": 7,
+   "phase": "Phase 2 – Core syllabus coverage",
+   "eng": "DBMS: Advanced PL/SQL: cursors, procedures, functions, triggers, packages and exceptions.",
+   "math": "Weekly mixed practice: 20 problems from this week's topics (Diff, Integ); re-solve the week's errors.",
+   "sci": "Physics: Weekly mixed MCQ set on this week's Physics (Heat); 8 MCQs; error repair. Chemistry: Weekly mixed MCQ set on this week's Chemistry (Water, Corrosion); 7 MCQs; error repair.",
+   "source": "E-DBMS, M-BITS, P-BITS, C-BITS",
+   "target": "Target: 20 Eng MCQs, 20 Maths problems, 15 Sci MCQs; accuracy 70%+. Rev: 15 min recall of DBMS; 7-day recall: Java; error notebook: 5+ mistakes; weekly audit"
+  },
+  {
+   "date": "2027-01-31",
+   "weekday": "Sun",
+   "load": "T",
+   "pdf_page": 26,
+   "week": 7,
+   "phase": "Phase 2 – Core syllabus coverage",
+   "eng": "TEST DAY – NO NEW SYLLABUS. PYQ Practice 7: 120 questions in 110 minutes (Engineering 60 · Maths 30 · Physics 15 · Chemistry 15). 9:00 AM start. Paper: T-TS23 (real paper) - attempt only questions on topics already covered; skip the rest. Syllabus covered so far: Engineering: DE, DS, Python, COM, OS, Java, DBMS (part); Mathematics: PF, Matrices, Trig, Complex, Geometry, Diff, Integ (part); Physics: Units, Vectors, Kinematics, WPE, Acoustics, Heat (part); Chemistry: Atomic, Bonding, Solutions, Acids-Bases, Electrochem, Water, Corrosion (part). 9:00–12:00 test · 1:00–3:00 PM analysis · 3:00–5:00 PM error correction · 7:00–8:00 PM weekly planning.",
+   "math": null,
+   "sci": null,
+   "source": "T-TS23 (real paper)",
+   "target": "One sitting. Record score, accuracy and time per section. Rev: update error notebook."
+  },
+  {
+   "date": "2027-02-01",
+   "weekday": "Mon",
+   "load": "H",
+   "pdf_page": 27,
+   "week": 8,
+   "phase": "Phase 2 – Core syllabus coverage",
+   "eng": "DBMS: NoSQL and MongoDB: document model, collections, CRUD operations; mixed DBMS MCQ practice.",
+   "math": "Integration and Applications: Integration by substitution.",
+   "sci": "Chemistry: Corrosion: Prevention of corrosion: coatings and cathodic protection.",
+   "source": "E-DBMS, M-INT, C-COR",
+   "target": "Target: 25 Eng MCQs, 20 Maths problems, 15 Sci MCQs; accuracy 75%+. Rev: 15 min recall of DBMS; 7-day recall: Java; error notebook: 5+ mistakes"
+  },
+  {
+   "date": "2027-02-02",
+   "weekday": "Tue",
+   "load": "M",
+   "pdf_page": 27,
+   "week": 8,
+   "phase": "Phase 2 – Core syllabus coverage",
+   "eng": "Computer Networks and Cyber Security: Introduction to networks; LAN components and devices; network topologies.",
+   "math": "Integration and Applications: Integration involving quadratic factors (reducible and irreducible).",
+   "sci": "Physics: Heat: Mixed Heat numerical practice and definitions.",
+   "source": "E-CN, M-INT, P-H",
+   "target": "Target: 20 Eng MCQs, 15 Maths problems, 15 Sci MCQs; accuracy 70%+. Rev: 15 min recall of DBMS; 7-day recall: Java; error notebook: 5+ mistakes"
+  },
+  {
+   "date": "2027-02-03",
+   "weekday": "Wed",
+   "load": "H",
+   "pdf_page": 27,
+   "week": 8,
+   "phase": "Phase 2 – Core syllabus coverage",
+   "eng": "Computer Networks and Cyber Security: OSI reference model: seven layers and functions; TCP/IP protocol suite.",
+   "math": "Integration and Applications: Integration by parts I.",
+   "sci": "Chemistry: Polymers: Polymers and polymerisation; types: addition and condensation polymerisation.",
+   "source": "E-CN, M-INT, C-POL",
+   "target": "Target: 25 Eng MCQs, 20 Maths problems, 15 Sci MCQs; accuracy 75%+. Rev: 15 min recall of CN; 7-day recall: Java; error notebook: 5+ mistakes"
+  },
+  {
+   "date": "2027-02-04",
+   "weekday": "Thu",
+   "load": "M",
+   "pdf_page": 27,
+   "week": 8,
+   "phase": "Phase 2 – Core syllabus coverage",
+   "eng": "Computer Networks and Cyber Security: Network addressing and subnetting: IPv4 classes, subnet masks; Network protocols and management: HTTP, FTP, SMTP, DNS, DHCP, SNMP.",
+   "math": "Integration and Applications: Integration by parts II; mixed indefinite-integral practice.",
+   "sci": "Physics: Modern Physics: Photoelectric effect: laws and Einstein's photoelectric equation; applications.",
+   "source": "E-CN, M-INT, P-M",
+   "target": "Target: 20 Eng MCQs, 15 Maths problems, 15 Sci MCQs; accuracy 70%+. Rev: 15 min recall of CN; 7-day recall: DBMS; error notebook: 5+ mistakes"
+  },
+  {
+   "date": "2027-02-05",
+   "weekday": "Fri",
+   "load": "H",
+   "pdf_page": 27,
+   "week": 8,
+   "phase": "Phase 2 – Core syllabus coverage",
+   "eng": "Computer Networks and Cyber Security: Encryption techniques: symmetric and asymmetric; System security: authentication, firewalls, antivirus; Threats and cybercrime: malware, phishing, DoS.",
+   "math": "Integration and Applications: Definite integrals: evaluation and standard problems.",
+   "sci": "Chemistry: Polymers: Plastics: thermoplastics and thermosetting plastics; properties and uses.",
+   "source": "E-CN, M-INT, C-POL",
+   "target": "Target: 25 Eng MCQs, 20 Maths problems, 15 Sci MCQs; accuracy 75%+. Rev: 15 min recall of CN; 7-day recall: DBMS; error notebook: 5+ mistakes"
+  },
+  {
+   "date": "2027-02-06",
+   "weekday": "Sat",
+   "load": "R",
+   "pdf_page": 27,
+   "week": 8,
+   "phase": "Phase 2 – Core syllabus coverage",
+   "eng": "Engineering (revision): Phase consolidation: revise DE, DS, Python, COM, OS, Java, DBMS, CN using one-page notes; 30 timed MCQs on these subjects; re-solve all logged errors.",
+   "math": "Revision: Mathematics formulae covered so far (formula notebook); 20 mixed problems; re-solve logged errors.",
+   "sci": "Physics: Revision: Physics formulae and definitions so far; 10 MCQs. Chemistry: Revision: Chemistry definitions and reactions so far; 10 MCQs.",
+   "source": "E-MIX, M-BITS, P-BITS, C-BITS",
+   "target": "Target: 30 Eng MCQs, 20 Maths problems, 20 Sci MCQs; accuracy 75%+. Rev: 15 min recall of CN; 7-day recall: DBMS; error notebook: 5+ mistakes; weekly audit"
+  },
+  {
+   "date": "2027-02-07",
+   "weekday": "Sun",
+   "load": "T",
+   "pdf_page": 27,
+   "week": 8,
+   "phase": "Phase 2 – Core syllabus coverage",
+   "eng": "TEST DAY – NO NEW SYLLABUS. PYQ Re-attempt 1 (weak topics): 140 questions in 125 minutes (Engineering 70 · Maths 35 · Physics 18 · Chemistry 17). 9:00 AM start. Paper: T-AP18, T-AP19, T-AP20 (re-attempt of missed questions) - attempt only questions on topics already covered; skip the rest. Syllabus covered so far: Engineering: DE, DS, Python, COM, OS, Java, DBMS, CN; Mathematics: PF, Matrices, Trig, Complex, Geometry, Diff, Integ (part); Physics: Units, Vectors, Kinematics, WPE, Acoustics, Heat, Modern (part); Chemistry: Atomic, Bonding, Solutions, Acids-Bases, Electrochem, Water, Corrosion, Polymers (part). 9:00–12:00 test · 1:00–3:00 PM analysis · 3:00–5:00 PM error correction · 7:00–8:00 PM weekly planning.",
+   "math": null,
+   "sci": null,
+   "source": "T-AP18, T-AP19, T-AP20 (re-attempt of missed questions)",
+   "target": "One sitting. Record score, accuracy and time per section. Rev: update error notebook."
+  },
+  {
+   "date": "2027-02-08",
+   "weekday": "Mon",
+   "load": "H",
+   "pdf_page": 28,
+   "week": 9,
+   "phase": "Phase 3 – Complete syllabus and sectional practice",
+   "eng": "Web Technologies: Principles of web designing; HTML: tags, lists, tables, links, images, forms.",
+   "math": "Integration and Applications: Properties of definite integrals; mixed Integration practice.",
+   "sci": "Physics: Modern Physics: Optical fibres: principle (total internal reflection), types, applications.",
+   "source": "E-WEB, M-INT, P-M",
+   "target": "Target: 25 Eng MCQs, 20 Maths problems, 15 Sci MCQs; accuracy 75%+. Rev: 15 min recall of all Engineering; 7-day recall: DBMS; error notebook: 5+ mistakes"
+  },
+  {
+   "date": "2027-02-09",
+   "weekday": "Tue",
+   "load": "M",
+   "pdf_page": 28,
+   "week": 9,
+   "phase": "Phase 3 – Complete syllabus and sectional practice",
+   "eng": "Web Technologies: Style sheets (CSS): inline, internal, external, selectors, properties, box model.",
+   "math": "Differential Equations: Definition, order and degree of a differential equation.",
+   "sci": "Chemistry: Polymers: Rubbers: natural rubber, vulcanisation, synthetic rubbers.",
+   "source": "E-WEB, M-DE, C-POL",
+   "target": "Target: 20 Eng MCQs, 15 Maths problems, 15 Sci MCQs; accuracy 70%+. Rev: 15 min recall of Web; 7-day recall: DBMS; error notebook: 5+ mistakes"
+  },
+  {
+   "date": "2027-02-10",
+   "weekday": "Wed",
+   "load": "H",
+   "pdf_page": 28,
+   "week": 9,
+   "phase": "Phase 3 – Complete syllabus and sectional practice",
+   "eng": "Web Technologies: Client-side scripting using JavaScript: variables, operators, functions, arrays, objects, DOM, events, form validation.",
+   "math": "Differential Equations: Formation of differential equations by eliminating arbitrary constants.",
+   "sci": "Physics: Modern Physics: Superconductivity: properties, types and applications.",
+   "source": "E-WEB, M-DE, P-M",
+   "target": "Target: 25 Eng MCQs, 20 Maths problems, 15 Sci MCQs; accuracy 75%+. Rev: 15 min recall of Web; 7-day recall: CN; error notebook: 5+ mistakes"
+  },
+  {
+   "date": "2027-02-11",
+   "weekday": "Thu",
+   "load": "M",
+   "pdf_page": 28,
+   "week": 9,
+   "phase": "Phase 3 – Complete syllabus and sectional practice",
+   "eng": "Web Technologies: jQuery: selectors, events, effects, DOM manipulation basics.",
+   "math": "Differential Equations: Variable-separable equations I.",
+   "sci": "Chemistry: Polymers: Fibres and other polymers; reactions, monomers and uses; mixed practice.",
+   "source": "E-WEB, M-DE, C-POL",
+   "target": "Target: 20 Eng MCQs, 15 Maths problems, 15 Sci MCQs; accuracy 70%+. Rev: 15 min recall of Web; 7-day recall: CN; error notebook: 5+ mistakes"
+  },
+  {
+   "date": "2027-02-12",
+   "weekday": "Fri",
+   "load": "H",
+   "pdf_page": 28,
+   "week": 9,
+   "phase": "Phase 3 – Complete syllabus and sectional practice",
+   "eng": "Web Technologies: Web servers and server-side scripting using PHP: web server concepts, PHP syntax, variables, arrays, functions, forms and sessions.",
+   "math": "Differential Equations: Variable-separable equations II; mixed problems.",
+   "sci": "Chemistry: Fuels: Definition, formation, composition and uses of fuels; calorific value; biogas.",
+   "source": "E-WEB, M-DE, C-FUEL",
+   "target": "Target: 25 Eng MCQs, 20 Maths problems, 15 Sci MCQs; accuracy 75%+. Rev: 15 min recall of Web; 7-day recall: CN; error notebook: 5+ mistakes"
+  },
+  {
+   "date": "2027-02-13",
+   "weekday": "Sat",
+   "load": "P",
+   "pdf_page": 28,
+   "week": 9,
+   "phase": "Phase 3 – Complete syllabus and sectional practice",
+   "eng": "Software Engineering: Basics of software engineering; software designs and life-cycle models: waterfall, prototype, spiral, iterative, RAD; software project management: estimation, scheduling, risk.",
+   "math": "Weekly mixed practice: 20 problems from this week's topics (Integ, DiffEq); re-solve the week's errors.",
+   "sci": "Physics: Weekly mixed MCQ set on this week's Physics (Modern); 8 MCQs; error repair. Chemistry: Weekly mixed MCQ set on this week's Chemistry (Polymers, Fuels); 7 MCQs; error repair.",
+   "source": "E-SE, M-BITS, P-BITS, C-BITS",
+   "target": "Target: 20 Eng MCQs, 20 Maths problems, 15 Sci MCQs; accuracy 70%+. Rev: 15 min recall of Web; 7-day recall: CN; error notebook: 5+ mistakes; weekly audit"
+  },
+  {
+   "date": "2027-02-14",
+   "weekday": "Sun",
+   "load": "T",
+   "pdf_page": 28,
+   "week": 9,
+   "phase": "Phase 3 – Complete syllabus and sectional practice",
+   "eng": "TEST DAY – NO NEW SYLLABUS. PYQ Re-attempt 2 (weak topics): 140 questions in 125 minutes (Engineering 70 · Maths 35 · Physics 18 · Chemistry 17). 9:00 AM start. Paper: T-AP21, T-AP22, T-TS22, T-TS23 (re-attempt of missed questions) - attempt only questions on topics already covered; skip the rest. Syllabus covered so far: Engineering: DE, DS, Python, COM, OS, Java, DBMS, CN, Web, SE (part); Mathematics: PF, Matrices, Trig, Complex, Geometry, Diff, Integ, DiffEq (part); Physics: Units, Vectors, Kinematics, WPE, Acoustics, Heat, Modern; Chemistry: Atomic, Bonding, Solutions, Acids-Bases, Electrochem, Water, Corrosion, Polymers, Fuels. 9:00–12:00 test · 1:00–3:00 PM analysis · 3:00–5:00 PM error correction · 7:00–8:00 PM weekly planning.",
+   "math": null,
+   "sci": null,
+   "source": "T-AP21, T-AP22, T-TS22, T-TS23 (re-attempt of missed questions)",
+   "target": "One sitting. Record score, accuracy and time per section. Rev: update error notebook."
+  },
+  {
+   "date": "2027-02-15",
+   "weekday": "Mon",
+   "load": "H",
+   "pdf_page": 29,
+   "week": 10,
+   "phase": "Phase 3 – Complete syllabus and sectional practice",
+   "eng": "Software Engineering: Requirement analysis and specifications: functional and non-functional requirements, SRS; Design: modularity, cohesion, coupling, design tools; Coding: standards, reviews, documentation.",
+   "math": "Differential Equations: First-order linear equations dy/dx + Py = Q: integrating factor and solution.",
+   "sci": "Chemistry: Environmental Chemistry: Environmental pollution: air and water pollutants, sources and effects.",
+   "source": "E-SE, M-DE, C-ENV",
+   "target": "Target: 25 Eng MCQs, 20 Maths problems, 15 Sci MCQs; accuracy 75%+. Rev: 15 min recall of SE; 7-day recall: all Engineering; error notebook: 5+ mistakes"
+  },
+  {
+   "date": "2027-02-16",
+   "weekday": "Tue",
+   "load": "M",
+   "pdf_page": 29,
+   "week": 10,
+   "phase": "Phase 3 – Complete syllabus and sectional practice",
+   "eng": "Software Engineering: Software testing: unit, integration, system, acceptance, black-box and white-box; Debugging; Reliability; Quality management; Maintenance.",
+   "math": "Trigonometry practice: compound, multiple and sub-multiple angles, transformations, inverse functions; 20 problems from unit-wise bit PDFs.",
+   "sci": "Chemistry: Environmental Chemistry: Greenhouse effect, global warming, ozone depletion, acid rain; control measures.",
+   "source": "E-SE, M-BITS, C-ENV",
+   "target": "Target: 20 Eng MCQs, 15 Maths problems, 15 Sci MCQs; accuracy 70%+. Rev: 15 min recall of SE; 7-day recall: Web; error notebook: 5+ mistakes"
+  },
+  {
+   "date": "2027-02-17",
+   "weekday": "Wed",
+   "load": "H",
+   "pdf_page": 29,
+   "week": 10,
+   "phase": "Phase 3 – Complete syllabus and sectional practice",
+   "eng": "Big Data and Cloud Computing: Data mining: concepts, tasks, techniques; Data warehousing: architecture, OLAP, ETL.",
+   "math": "Differentiation practice: limits, first principles, chain rule, implicit, parametric, logarithmic; 20 problems.",
+   "sci": "Physics: Numerical practice: Units and Dimensions, Vectors, Kinematics; 15 MCQs.",
+   "source": "E-BD, M-BITS, P-BITS",
+   "target": "Target: 25 Eng MCQs, 20 Maths problems, 15 Sci MCQs; accuracy 75%+. Rev: 15 min recall of SE; 7-day recall: Web; error notebook: 5+ mistakes"
+  },
+  {
+   "date": "2027-02-18",
+   "weekday": "Thu",
+   "load": "M",
+   "pdf_page": 29,
+   "week": 10,
+   "phase": "Phase 3 – Complete syllabus and sectional practice",
+   "eng": "Big Data and Cloud Computing: Big data: characteristics (the Vs), sources, types; Big data analytics: types and tools.",
+   "math": "Differentiation applications and partial derivatives: tangents, normals, rates, maxima/minima, errors; 20 problems.",
+   "sci": "Chemistry: Practice: Atomic Structure, Bonding, Solutions, Acids and Bases; 15 MCQs.",
+   "source": "E-BD, M-BITS, C-BITS",
+   "target": "Target: 20 Eng MCQs, 15 Maths problems, 15 Sci MCQs; accuracy 70%+. Rev: 15 min recall of BD; 7-day recall: Web; error notebook: 5+ mistakes"
+  },
+  {
+   "date": "2027-02-19",
+   "weekday": "Fri",
+   "load": "H",
+   "pdf_page": 29,
+   "week": 10,
+   "phase": "Phase 3 – Complete syllabus and sectional practice",
+   "eng": "Big Data and Cloud Computing: Big data technologies: Hadoop ecosystem, HDFS and MapReduce basics, NoSQL; Cloud computing: service models (IaaS, PaaS, SaaS), deployment models, virtualisation.",
+   "math": "Integration practice I: standard forms, decomposition, substitution, quadratic factors; 20 problems.",
+   "sci": "Physics: Numerical practice: Work-Power-Energy, Acoustics (Doppler, reverberation); 15 MCQs.",
+   "source": "E-BD, M-BITS, P-BITS",
+   "target": "Target: 25 Eng MCQs, 20 Maths problems, 15 Sci MCQs; accuracy 75%+. Rev: 15 min recall of BD; 7-day recall: Web; error notebook: 5+ mistakes"
+  },
+  {
+   "date": "2027-02-20",
+   "weekday": "Sat",
+   "load": "P",
+   "pdf_page": 29,
+   "week": 10,
+   "phase": "Phase 3 – Complete syllabus and sectional practice",
+   "eng": "Android Programming: Android basics and anatomy of an Android application; components; activity life cycle; intents.",
+   "math": "Weekly mixed practice: 20 problems from this week's topics (DiffEq); re-solve the week's errors.",
+   "sci": "Physics: Weekly mixed MCQ set on this week's Physics (this week's units); 8 MCQs; error repair. Chemistry: Weekly mixed MCQ set on this week's Chemistry (Environ); 7 MCQs; error repair.",
+   "source": "E-AND, M-BITS, P-BITS, C-BITS",
+   "target": "Target: 20 Eng MCQs, 20 Maths problems, 15 Sci MCQs; accuracy 70%+. Rev: 15 min recall of BD; 7-day recall: Web; error notebook: 5+ mistakes; weekly audit"
+  },
+  {
+   "date": "2027-02-21",
+   "weekday": "Sun",
+   "load": "T",
+   "pdf_page": 29,
+   "week": 10,
+   "phase": "Phase 3 – Complete syllabus and sectional practice",
+   "eng": "TEST DAY – NO NEW SYLLABUS. Mock Practice 1: 160 questions in 145 minutes (Engineering 80 · Maths 40 · Physics 20 · Chemistry 20). 9:00 AM start. Paper: T-SYN-A (synthetic mock) - attempt only questions on topics already covered; skip the rest. Syllabus covered so far: Engineering: DE, DS, Python, COM, OS, Java, DBMS, CN, Web, SE, BD, Android (part); Mathematics: PF, Matrices, Trig, Complex, Geometry, Diff, Integ, DiffEq; Physics: Units, Vectors, Kinematics, WPE, Acoustics, Heat, Modern; Chemistry: Atomic, Bonding, Solutions, Acids-Bases, Electrochem, Water, Corrosion, Polymers, Fuels, Environ. 9:00–12:00 test · 1:00–3:00 PM analysis · 3:00–5:00 PM error correction · 7:00–8:00 PM weekly planning.",
+   "math": null,
+   "sci": null,
+   "source": "T-SYN-A (synthetic mock)",
+   "target": "One sitting. Record score, accuracy and time per section. Rev: update error notebook."
+  },
+  {
+   "date": "2027-02-22",
+   "weekday": "Mon",
+   "load": "H",
+   "pdf_page": 30,
+   "week": 11,
+   "phase": "Phase 3 – Complete syllabus and sectional practice",
+   "eng": "Android Programming: User interface: layouts and UI controls (TextView, EditText, Button, ListView, etc.).",
+   "math": "Integration practice II: by parts, definite integrals and properties; 20 problems.",
+   "sci": "Chemistry: Practice: Electrochemistry, Water Technology, Corrosion; 15 MCQs.",
+   "source": "E-AND, M-BITS, C-BITS",
+   "target": "Target: 25 Eng MCQs, 20 Maths problems, 15 Sci MCQs; accuracy 75%+. Rev: 15 min recall of Android; 7-day recall: SE; error notebook: 5+ mistakes"
+  },
+  {
+   "date": "2027-02-23",
+   "weekday": "Tue",
+   "load": "M",
+   "pdf_page": 30,
+   "week": 11,
+   "phase": "Phase 3 – Complete syllabus and sectional practice",
+   "eng": "Android Programming: Advanced concepts and database connectivity: SQLite, content providers, services; mixed Android MCQ practice.",
+   "math": "Differential Equations and Partial Fractions: order/degree, formation, separable, linear; proper fractions; 20 problems.",
+   "sci": "Physics: Practice: Heat gas-law numericals and Modern Physics; 15 MCQs.",
+   "source": "E-AND, M-BITS, P-BITS",
+   "target": "Target: 20 Eng MCQs, 15 Maths problems, 15 Sci MCQs; accuracy 70%+. Rev: 15 min recall of Android; 7-day recall: SE; error notebook: 5+ mistakes"
+  },
+  {
+   "date": "2027-02-24",
+   "weekday": "Wed",
+   "load": "H",
+   "pdf_page": 30,
+   "week": 11,
+   "phase": "Phase 3 – Complete syllabus and sectional practice",
+   "eng": "Internet of Things: Introduction to IoT: definition, characteristics, architecture; IoT data protocols: MQTT, CoAP and others.",
+   "math": "Analytical Geometry and Complex Numbers: circle, parabola, ellipse, hyperbola; polar/Euler form; 20 problems.",
+   "sci": "Chemistry: Practice: Polymers, Fuels, Environmental Chemistry (reactions and definitions); 15 MCQs.",
+   "source": "E-IOT, M-BITS, C-BITS",
+   "target": "Target: 25 Eng MCQs, 20 Maths problems, 15 Sci MCQs; accuracy 75%+. Rev: 15 min recall of Android; 7-day recall: SE; error notebook: 5+ mistakes"
+  },
+  {
+   "date": "2027-02-25",
+   "weekday": "Thu",
+   "load": "M",
+   "pdf_page": 30,
+   "week": 11,
+   "phase": "Phase 3 – Complete syllabus and sectional practice",
+   "eng": "Internet of Things: Communication technologies: Zigbee, Bluetooth, NFC, RFID, IEEE 802.15.4; Wireless sensor networks (WSN): architecture and applications.",
+   "math": "Matrices practice: determinants, adjoint, inverse, Cramer's rule, matrix inversion; 20 problems.",
+   "sci": "Physics: Weak-topic repair from Sunday test analysis; 15 MCQs.",
+   "source": "E-IOT, M-BITS, P-BITS",
+   "target": "Target: 20 Eng MCQs, 15 Maths problems, 15 Sci MCQs; accuracy 70%+. Rev: 15 min recall of IoT; 7-day recall: BD; error notebook: 5+ mistakes"
+  },
+  {
+   "date": "2027-02-26",
+   "weekday": "Fri",
+   "load": "H",
+   "pdf_page": 30,
+   "week": 11,
+   "phase": "Phase 3 – Complete syllabus and sectional practice",
+   "eng": "Internet of Things: IoT applications: automation, healthcare, smart homes.",
+   "math": "Weak-topic repair from Sunday test analysis (re-solve every wrong Mathematics question); 20 problems.",
+   "sci": "Chemistry: Weak-topic repair from Sunday test analysis; 15 MCQs.",
+   "source": "E-IOT, M-BITS, C-BITS",
+   "target": "Target: 25 Eng MCQs, 20 Maths problems, 15 Sci MCQs; accuracy 75%+. Rev: 15 min recall of IoT; 7-day recall: BD; error notebook: 5+ mistakes"
+  },
+  {
+   "date": "2027-02-27",
+   "weekday": "Sat",
+   "load": "P",
+   "pdf_page": 30,
+   "week": 11,
+   "phase": "Phase 3 – Complete syllabus and sectional practice",
+   "eng": "Internet of Things: Smart cities, smart classrooms, smart energy, smart factories and smart transportation.",
+   "math": "Weekly mixed practice: 20 problems from this week's topics (this week's topics); re-solve the week's errors.",
+   "sci": "Physics: Weekly mixed MCQ set on this week's Physics (this week's units); 8 MCQs; error repair. Chemistry: Weekly mixed MCQ set on this week's Chemistry (this week's units); 7 MCQs; error repair.",
+   "source": "E-IOT, M-BITS, P-BITS, C-BITS",
+   "target": "Target: 20 Eng MCQs, 20 Maths problems, 15 Sci MCQs; accuracy 70%+. Rev: 15 min recall of IoT; 7-day recall: BD; error notebook: 5+ mistakes; weekly audit"
+  },
+  {
+   "date": "2027-02-28",
+   "weekday": "Sun",
+   "load": "T",
+   "pdf_page": 30,
+   "week": 11,
+   "phase": "Phase 3 – Complete syllabus and sectional practice",
+   "eng": "TEST DAY – NO NEW SYLLABUS. Mock Practice 2 (whole syllabus): 180 questions in 165 minutes (Engineering 90 · Maths 45 · Physics 23 · Chemistry 22). 9:00 AM start. Paper: T-SYN-B (synthetic mock) - attempt only questions on topics already covered; skip the rest. Syllabus covered so far: Engineering: DE, DS, Python, COM, OS, Java, DBMS, CN, Web, SE, BD, Android, IoT; Mathematics: PF, Matrices, Trig, Complex, Geometry, Diff, Integ, DiffEq; Physics: Units, Vectors, Kinematics, WPE, Acoustics, Heat, Modern; Chemistry: Atomic, Bonding, Solutions, Acids-Bases, Electrochem, Water, Corrosion, Polymers, Fuels, Environ. 9:00–12:00 test · 1:00–3:00 PM analysis · 3:00–5:00 PM error correction · 7:00–8:00 PM weekly planning.",
+   "math": null,
+   "sci": null,
+   "source": "T-SYN-B (synthetic mock)",
+   "target": "One sitting. Record score, accuracy and time per section. Rev: update error notebook."
+  },
+  {
+   "date": "2027-03-01",
+   "weekday": "Mon",
+   "load": "H",
+   "pdf_page": 31,
+   "week": 12,
+   "phase": "Phase 4 – PYQs, consolidation and full mocks",
+   "eng": "Data Structures through C: PYQ drill: sorting, linked lists, stacks, queues, trees; 15 MCQs + error repair. Operating Systems: PYQ drill: scheduling, deadlock, memory management, disk scheduling; 15 MCQs + error repair.",
+   "math": "Trigonometry PYQ set: compound/multiple angles, transformations, inverse functions; 20 problems.",
+   "sci": "Physics: PYQ set: Units, Vectors, Kinematics, Work-Power-Energy; 15 MCQs.",
+   "source": "E-DS, E-OS, M-TRI, P-BITS",
+   "target": "Target: 25 Eng MCQs, 20 Maths problems, 15 Sci MCQs; accuracy 75%+. Rev: 15 min recall of IoT; 7-day recall: Android; error notebook: 5+ mistakes"
+  },
+  {
+   "date": "2027-03-02",
+   "weekday": "Tue",
+   "load": "M",
+   "pdf_page": 31,
+   "week": 12,
+   "phase": "Phase 4 – PYQs, consolidation and full mocks",
+   "eng": "Java Programming: PYQ drill: inheritance, interfaces, collections, exceptions, threads, AWT; 15 MCQs. Computer Organisation and Microprocessors: PYQ drill: CPU, memory, I/O, 8086; 12 MCQs + error repair.",
+   "math": "Differentiation PYQ set: limits, chain rule, implicit/parametric, applications; 20 problems.",
+   "sci": "Chemistry: PYQ set: Atomic Structure, Bonding, Solutions, Acids and Bases; 15 MCQs.",
+   "source": "E-JAVA, E-CO, M-DIFF, C-BITS",
+   "target": "Target: 20 Eng MCQs, 15 Maths problems, 15 Sci MCQs; accuracy 70%+. Rev: 15 min recall of DS + OS; 7-day recall: Android; error notebook: 5+ mistakes"
+  },
+  {
+   "date": "2027-03-03",
+   "weekday": "Wed",
+   "load": "H",
+   "pdf_page": 31,
+   "week": 12,
+   "phase": "Phase 4 – PYQs, consolidation and full mocks",
+   "eng": "DBMS: PYQ drill: normalisation, SQL queries, PL/SQL, MongoDB; 15 MCQs. Python Programming: PYQ drill: data structures, OOP, file and exception handling; 12 MCQs + code tracing.",
+   "math": "Integration PYQ set: substitution, parts, definite integrals and properties; 20 problems.",
+   "sci": "Physics: PYQ set: Acoustics, Heat, Modern Physics numericals; 15 MCQs.",
+   "source": "E-DBMS, E-PY, M-INT, P-BITS",
+   "target": "Target: 25 Eng MCQs, 20 Maths problems, 15 Sci MCQs; accuracy 75%+. Rev: 15 min recall of Java + COM; 7-day recall: Android; error notebook: 5+ mistakes"
+  },
+  {
+   "date": "2027-03-04",
+   "weekday": "Thu",
+   "load": "M",
+   "pdf_page": 31,
+   "week": 12,
+   "phase": "Phase 4 – PYQs, consolidation and full mocks",
+   "eng": "Web Technologies: PYQ drill: HTML/CSS tags and properties, JavaScript, jQuery, PHP; 15 MCQs. Internet of Things: PYQ drill: protocols, WSN, application domains; 12 MCQs.",
+   "math": "Differential Equations and Matrices PYQ set: order/degree, separable, linear; determinants, inverse, Cramer's rule; 20 problems.",
+   "sci": "Chemistry: PYQ set: Electrochemistry, Water Technology, Corrosion; 15 MCQs.",
+   "source": "E-WEB, E-IOT, M-DE, M-MAT, C-BITS",
+   "target": "Target: 20 Eng MCQs, 15 Maths problems, 15 Sci MCQs; accuracy 70%+. Rev: 15 min recall of DBMS + Python; 7-day recall: IoT; error notebook: 5+ mistakes"
+  },
+  {
+   "date": "2027-03-05",
+   "weekday": "Fri",
+   "load": "H",
+   "pdf_page": 31,
+   "week": 12,
+   "phase": "Phase 4 – PYQs, consolidation and full mocks",
+   "eng": "Computer Networks and Cyber Security: PYQ drill: OSI/TCP-IP, subnetting, protocols, security; 12 MCQs. Digital Electronics: PYQ drill: number systems, Boolean algebra, flip-flops, counters; 12 MCQs. Software Engineering: PYQ drill: life-cycle models, testing, SRS; 10 MCQs.",
+   "math": "Analytical Geometry, Partial Fractions and Complex Numbers PYQ set; 20 problems.",
+   "sci": "Chemistry: PYQ set: Polymers, Fuels, Environmental Chemistry; 15 MCQs.",
+   "source": "E-CN, E-DE, E-SE, M-GEO, M-PF, M-CPLX, C-BITS",
+   "target": "Target: 25 Eng MCQs, 20 Maths problems, 15 Sci MCQs; accuracy 75%+. Rev: 15 min recall of Web + IoT; 7-day recall: IoT; error notebook: 5+ mistakes"
+  },
+  {
+   "date": "2027-03-06",
+   "weekday": "Sat",
+   "load": "T",
+   "pdf_page": 31,
+   "week": 12,
+   "phase": "Phase 4 – PYQs, consolidation and full mocks",
+   "eng": "Timed sectional day 1. Engineering 100 Qs in 90 min (6:30–8:00), then analysis and error log until 9:00.",
+   "math": "Mathematics 50 Qs in 45 min, then analysis and error log.",
+   "sci": "Physics 25 Qs (25 min) and Chemistry 25 Qs (25 min); 10 min to log errors.",
+   "source": "unit-wise bit PDFs E-MIX / M-BITS / P-BITS / C-BITS",
+   "target": "200–50 timed Qs; full error repair. Rev: 15 min recall; 5+ errors."
+  },
+  {
+   "date": "2027-03-07",
+   "weekday": "Sun",
+   "load": "T",
+   "pdf_page": 31,
+   "week": 12,
+   "phase": "Phase 4 – PYQs, consolidation and full mocks",
+   "eng": "TEST DAY – NO NEW SYLLABUS. Full Mock 1: 200 questions in 180 minutes (Engineering 100 · Maths 50 · Physics 25 · Chemistry 25). 9:00 AM start. Syllabus covered so far: Engineering: DE, DS, Python, COM, OS, Java, DBMS, CN, Web, SE, BD, Android, IoT; Mathematics: PF, Matrices, Trig, Complex, Geometry, Diff, Integ, DiffEq; Physics: Units, Vectors, Kinematics, WPE, Acoustics, Heat, Modern; Chemistry: Atomic, Bonding, Solutions, Acids-Bases, Electrochem, Water, Corrosion, Polymers, Fuels, Environ. 9:00–12:00 test · 1:00–3:00 PM analysis · 3:00–5:00 PM error correction · 7:00–8:00 PM weekly planning.",
+   "math": null,
+   "sci": null,
+   "source": "T-AP18 (real paper)",
+   "target": "One sitting. Record score, accuracy and time per section. Rev: update error notebook."
+  },
+  {
+   "date": "2027-03-08",
+   "weekday": "Mon",
+   "load": "H",
+   "pdf_page": 32,
+   "week": 13,
+   "phase": "Phase 4 – PYQs, consolidation and full mocks",
+   "eng": "Operating Systems: Weak-topic repair from Full Mock 1 analysis; re-solve all errors; 15 fresh MCQs. Data Structures through C: Weak-topic repair from Full Mock 1 analysis; trace code by hand; 15 fresh MCQs.",
+   "math": "Weak-topic repair from Full Mock 1: Trigonometry and Differentiation errors; 20 problems.",
+   "sci": "Physics: Weak-topic repair from Full Mock 1: re-derive formulae and redo numericals; 15 MCQs.",
+   "source": "E-OS, E-DS, M-BITS, P-BITS",
+   "target": "Target: 25 Eng MCQs, 20 Maths problems, 15 Sci MCQs; accuracy 75%+. Rev: 15 min recall of CN + DE + SE; 7-day recall: IoT; error notebook: 5+ mistakes"
+  },
+  {
+   "date": "2027-03-09",
+   "weekday": "Tue",
+   "load": "M",
+   "pdf_page": 32,
+   "week": 13,
+   "phase": "Phase 4 – PYQs, consolidation and full mocks",
+   "eng": "Java Programming: Weak-topic repair from Full Mock 1; predict-the-output practice; 15 MCQs. DBMS: Weak-topic repair from Full Mock 1; write SQL by hand; 15 MCQs.",
+   "math": "Weak-topic repair from Full Mock 1: Integration and Differential Equations errors; 20 problems.",
+   "sci": "Chemistry: Weak-topic repair from Full Mock 1: reactions, definitions and numericals; 15 MCQs.",
+   "source": "E-JAVA, E-DBMS, M-BITS, C-BITS",
+   "target": "Target: 20 Eng MCQs, 15 Maths problems, 15 Sci MCQs; accuracy 70%+. Rev: 15 min recall of OS + DS; 7-day recall: IoT; error notebook: 5+ mistakes"
+  },
+  {
+   "date": "2027-03-10",
+   "weekday": "Wed",
+   "load": "T",
+   "pdf_page": 32,
+   "week": 13,
+   "phase": "Phase 4 – PYQs, consolidation and full mocks",
+   "eng": "FULL-LENGTH MOCK – FULL MOCK 2: 200 questions in 180 minutes (Engineering 100 · Maths 50 · Physics 25 · Chemistry 25). 6:30–9:30 AM exam conditions (breakfast moves to 9:30) · 10:00–11:30 AM Engineering analysis · 4:00–5:00 PM Maths, Physics and Chemistry analysis and error correction · 8:30–8:45 PM recall and error notebook. Paper: T-AP19 (real paper).",
+   "math": null,
+   "sci": null,
+   "source": "T-AP19",
+   "target": "One sitting. Record score by section and time per section; top-10 errors to the notebook."
+  },
+  {
+   "date": "2027-03-11",
+   "weekday": "Thu",
+   "load": "M",
+   "pdf_page": 32,
+   "week": 13,
+   "phase": "Phase 4 – PYQs, consolidation and full mocks",
+   "eng": "Web Technologies: Weak-topic repair from Full Mock 2; tag/property recall; 15 MCQs. Computer Organisation and Microprocessors: Weak-topic repair from Full Mock 2; 8086 instructions and arithmetic numericals; 15 MCQs.",
+   "math": "Weak-topic repair from Full Mock 2: Matrices, Geometry, Complex Numbers; 20 problems.",
+   "sci": "Physics: Weak-topic repair from Full Mock 2: numericals; 15 MCQs. Chemistry: Weak-topic repair from Full Mock 2: definitions; 8 MCQs.",
+   "source": "E-WEB, E-CO, M-BITS, P-BITS, C-BITS",
+   "target": "Target: 20 Eng MCQs, 15 Maths problems, 15 Sci MCQs; accuracy 70%+. Rev: 15 min recall of Java + DBMS; 7-day recall: DS + OS; error notebook: 5+ mistakes"
+  },
+  {
+   "date": "2027-03-12",
+   "weekday": "Fri",
+   "load": "H",
+   "pdf_page": 32,
+   "week": 13,
+   "phase": "Phase 4 – PYQs, consolidation and full mocks",
+   "eng": "Python Programming: High-yield drill: programs-output, OOP, file handling; 12 MCQs. Internet of Things: High-yield drill: protocols, WSN, applications; 12 MCQs. Android Programming: High-yield drill: life cycle, intents, layouts, SQLite; 12 MCQs.",
+   "math": "Timed practice: 25 mixed Mathematics questions in 25 minutes + error repair.",
+   "sci": "Physics: Timed practice: 15 MCQs, then repair errors. Chemistry: Timed practice: 15 MCQs, then repair errors.",
+   "source": "E-PY, E-IOT, E-AND, M-BITS, P-BITS, C-BITS",
+   "target": "Target: 25 Eng MCQs, 20 Maths problems, 15 Sci MCQs; accuracy 75%+. Rev: 15 min recall of Web + COM; 7-day recall: Java + COM; error notebook: 5+ mistakes"
+  },
+  {
+   "date": "2027-03-13",
+   "weekday": "Sat",
+   "load": "T",
+   "pdf_page": 32,
+   "week": 13,
+   "phase": "Phase 4 – PYQs, consolidation and full mocks",
+   "eng": "PYQ paper T-TS23 (sectional day). Engineering 100 Qs in 90 min (6:30–8:00), then analysis and error log until 9:00.",
+   "math": "Mathematics 50 Qs in 45 min, then analysis and error log.",
+   "sci": "Physics 25 Qs (25 min) and Chemistry 25 Qs (25 min); 10 min to log errors.",
+   "source": "T-TS23",
+   "target": "200–50 timed Qs; full error repair. Rev: 15 min recall; 5+ errors."
+  },
+  {
+   "date": "2027-03-14",
+   "weekday": "Sun",
+   "load": "T",
+   "pdf_page": 32,
+   "week": 13,
+   "phase": "Phase 4 – PYQs, consolidation and full mocks",
+   "eng": "TEST DAY – NO NEW SYLLABUS. Full Mock 3: 200 questions in 180 minutes (Engineering 100 · Maths 50 · Physics 25 · Chemistry 25). 9:00 AM start. Syllabus covered so far: Engineering: DE, DS, Python, COM, OS, Java, DBMS, CN, Web, SE, BD, Android, IoT; Mathematics: PF, Matrices, Trig, Complex, Geometry, Diff, Integ, DiffEq; Physics: Units, Vectors, Kinematics, WPE, Acoustics, Heat, Modern; Chemistry: Atomic, Bonding, Solutions, Acids-Bases, Electrochem, Water, Corrosion, Polymers, Fuels, Environ. 9:00–12:00 test · 1:00–3:00 PM analysis · 3:00–5:00 PM error correction · 7:00–8:00 PM weekly planning.",
+   "math": null,
+   "sci": null,
+   "source": "T-AP20 (real paper)",
+   "target": "One sitting. Record score, accuracy and time per section. Rev: update error notebook."
+  },
+  {
+   "date": "2027-03-15",
+   "weekday": "Mon",
+   "load": "H",
+   "pdf_page": 33,
+   "week": 14,
+   "phase": "Phase 4 – PYQs, consolidation and full mocks",
+   "eng": "Data Structures through C: High-weight drill: 20 mixed MCQs and one-page notes recall. Operating Systems: High-weight drill: 20 mixed MCQs and numericals. Java Programming: High-weight drill: 20 mixed MCQs and output prediction.",
+   "math": "Weak-topic repair from Full Mock 3 analysis; 20 problems.",
+   "sci": "Physics: Weak-topic repair from Full Mock 3: numericals; 15 MCQs.",
+   "source": "E-DS, E-OS, E-JAVA, M-BITS, P-BITS",
+   "target": "Target: 25 Eng MCQs, 20 Maths problems, 15 Sci MCQs; accuracy 75%+. Rev: 15 min recall of Python + IoT + Android; 7-day recall: DBMS + Python; error notebook: 5+ mistakes"
+  },
+  {
+   "date": "2027-03-16",
+   "weekday": "Tue",
+   "load": "M",
+   "pdf_page": 33,
+   "week": 14,
+   "phase": "Phase 4 – PYQs, consolidation and full mocks",
+   "eng": "Computer Organisation and Microprocessors: Weak-topic repair from Full Mock 3; 15 MCQs. DBMS: Weak-topic repair from Full Mock 3; 15 MCQs. Computer Networks and Cyber Security: Weak-topic repair from Full Mock 3; 12 MCQs.",
+   "math": "Weak-topic repair from Full Mock 3: formulae and standard results; 20 problems.",
+   "sci": "Chemistry: Weak-topic repair from Full Mock 3; 15 MCQs.",
+   "source": "E-CO, E-DBMS, E-CN, M-BITS, C-BITS",
+   "target": "Target: 20 Eng MCQs, 15 Maths problems, 15 Sci MCQs; accuracy 70%+. Rev: 15 min recall of DS + OS + Java; 7-day recall: Web + IoT; error notebook: 5+ mistakes"
+  },
+  {
+   "date": "2027-03-17",
+   "weekday": "Wed",
+   "load": "T",
+   "pdf_page": 33,
+   "week": 14,
+   "phase": "Phase 4 – PYQs, consolidation and full mocks",
+   "eng": "FULL-LENGTH MOCK – FULL MOCK 4: 200 questions in 180 minutes (Engineering 100 · Maths 50 · Physics 25 · Chemistry 25). 6:30–9:30 AM exam conditions (breakfast moves to 9:30) · 10:00–11:30 AM Engineering analysis · 4:00–5:00 PM Maths, Physics and Chemistry analysis and error correction · 8:30–8:45 PM recall and error notebook. Paper: T-AP21 (real paper).",
+   "math": null,
+   "sci": null,
+   "source": "T-AP21",
+   "target": "One sitting. Record score by section and time per section; top-10 errors to the notebook."
+  },
+  {
+   "date": "2027-03-18",
+   "weekday": "Thu",
+   "load": "M",
+   "pdf_page": 33,
+   "week": 14,
+   "phase": "Phase 4 – PYQs, consolidation and full mocks",
+   "eng": "Web Technologies: Final PYQ round; 15 MCQs. Python Programming: Final PYQ round; 12 MCQs. Internet of Things: Final PYQ round; 12 MCQs.",
+   "math": "Weak-topic repair from Full Mock 4; 20 problems.",
+   "sci": "Physics: Weak-topic repair from Full Mock 4; 8 MCQs. Chemistry: Weak-topic repair from Full Mock 4; 8 MCQs.",
+   "source": "E-WEB, E-PY, E-IOT, M-BITS, P-BITS, C-BITS",
+   "target": "Target: 20 Eng MCQs, 15 Maths problems, 15 Sci MCQs; accuracy 70%+. Rev: 15 min recall of COM + DBMS + CN; 7-day recall: CN + DE + SE; error notebook: 5+ mistakes"
+  },
+  {
+   "date": "2027-03-19",
+   "weekday": "Fri",
+   "load": "H",
+   "pdf_page": 33,
+   "week": 14,
+   "phase": "Phase 4 – PYQs, consolidation and full mocks",
+   "eng": "Digital Electronics: Final PYQ round; 12 MCQs. Software Engineering: Final PYQ round; 12 MCQs. Big Data and Cloud Computing: Final PYQ round; 12 MCQs. Android Programming: Final PYQ round; 12 MCQs.",
+   "math": "Mixed timed set: 30 Mathematics questions in 30 minutes + error repair.",
+   "sci": "Chemistry: Mixed timed set: 20 MCQs on Polymers, Water, Electrochemistry, Corrosion.",
+   "source": "E-DE, E-SE, E-BD, E-AND, M-BITS, C-BITS",
+   "target": "Target: 25 Eng MCQs, 20 Maths problems, 15 Sci MCQs; accuracy 75%+. Rev: 15 min recall of Web + Python + IoT; 7-day recall: OS + DS; error notebook: 5+ mistakes"
+  },
+  {
+   "date": "2027-03-20",
+   "weekday": "Sat",
+   "load": "T",
+   "pdf_page": 33,
+   "week": 14,
+   "phase": "Phase 4 – PYQs, consolidation and full mocks",
+   "eng": "Wrong-answer re-attempt paper. Engineering 100 Qs in 90 min (6:30–8:00), then analysis and error log until 9:00.",
+   "math": "Mathematics 50 Qs in 45 min, then analysis and error log.",
+   "sci": "Physics 25 Qs (25 min) and Chemistry 25 Qs (25 min); 10 min to log errors.",
+   "source": "T-AP18 to T-AP21",
+   "target": "200–50 timed Qs; full error repair. Rev: 15 min recall; 5+ errors."
+  },
+  {
+   "date": "2027-03-21",
+   "weekday": "Sun",
+   "load": "T",
+   "pdf_page": 33,
+   "week": 14,
+   "phase": "Phase 4 – PYQs, consolidation and full mocks",
+   "eng": "TEST DAY – NO NEW SYLLABUS. Full Mock 5: 200 questions in 180 minutes (Engineering 100 · Maths 50 · Physics 25 · Chemistry 25). 9:00 AM start. Syllabus covered so far: Engineering: DE, DS, Python, COM, OS, Java, DBMS, CN, Web, SE, BD, Android, IoT; Mathematics: PF, Matrices, Trig, Complex, Geometry, Diff, Integ, DiffEq; Physics: Units, Vectors, Kinematics, WPE, Acoustics, Heat, Modern; Chemistry: Atomic, Bonding, Solutions, Acids-Bases, Electrochem, Water, Corrosion, Polymers, Fuels, Environ. 9:00–12:00 test · 1:00–3:00 PM analysis · 3:00–5:00 PM error correction · 7:00–8:00 PM weekly planning.",
+   "math": null,
+   "sci": null,
+   "source": "T-AP22 (real paper)",
+   "target": "One sitting. Record score, accuracy and time per section. Rev: update error notebook."
+  },
+  {
+   "date": "2027-03-22",
+   "weekday": "Mon",
+   "load": "R",
+   "pdf_page": 34,
+   "week": 15,
+   "phase": "Phase 5 – Final revision and examination readiness",
+   "eng": "Data Structures through C: Final revision: one-page notes, algorithms and code patterns; 15 MCQs. Operating Systems: Final revision: scheduling, deadlock, paging formulae; 15 MCQs.",
+   "math": "Formula revision: Trigonometry, Complex Numbers, Partial Fractions; 20 problems.",
+   "sci": "Physics: Numerical practice: Units, Vectors, Kinematics, Work-Power-Energy; 20 MCQs.",
+   "source": "E-DS, E-OS, M-BITS, P-BITS",
+   "target": "Target: 30 Eng MCQs, 20 Maths problems, 20 Sci MCQs; accuracy 75%+. Rev: 15 min recall of DE + SE + BD + Android; 7-day recall: Java + DBMS; error notebook: 5+ mistakes"
+  },
+  {
+   "date": "2027-03-23",
+   "weekday": "Tue",
+   "load": "R",
+   "pdf_page": 34,
+   "week": 15,
+   "phase": "Phase 5 – Final revision and examination readiness",
+   "eng": "Java Programming: Final revision: OOP rules, exceptions, threads, event handling; 15 MCQs. Python Programming: Final revision: syntax, data structures, OOP, file handling; 15 MCQs.",
+   "math": "Formula revision: Differentiation and its applications; 20 problems.",
+   "sci": "Chemistry: Definitions and reactions: Atomic Structure, Bonding, Solutions, Acids and Bases; 20 MCQs.",
+   "source": "E-JAVA, E-PY, M-DIFF, C-BITS",
+   "target": "Target: 30 Eng MCQs, 20 Maths problems, 20 Sci MCQs; accuracy 75%+. Rev: 15 min recall of DS + OS; 7-day recall: Web + COM; error notebook: 5+ mistakes"
+  },
+  {
+   "date": "2027-03-24",
+   "weekday": "Wed",
+   "load": "T",
+   "pdf_page": 34,
+   "week": 15,
+   "phase": "Phase 5 – Final revision and examination readiness",
+   "eng": "FULL-LENGTH MOCK – FULL MOCK 6: 200 questions in 180 minutes (Engineering 100 · Maths 50 · Physics 25 · Chemistry 25). 6:30–9:30 AM exam conditions (breakfast moves to 9:30) · 10:00–11:30 AM Engineering analysis · 4:00–5:00 PM Maths, Physics and Chemistry analysis and error correction · 8:30–8:45 PM recall and error notebook. Paper: T-TS22 (real paper).",
+   "math": null,
+   "sci": null,
+   "source": "T-TS22",
+   "target": "One sitting. Record score by section and time per section; top-10 errors to the notebook."
+  },
+  {
+   "date": "2027-03-25",
+   "weekday": "Thu",
+   "load": "R",
+   "pdf_page": 34,
+   "week": 15,
+   "phase": "Phase 5 – Final revision and examination readiness",
+   "eng": "Computer Organisation and Microprocessors: Final revision: arithmetic, memory, 8086; 15 MCQs. DBMS: Final revision: SQL and PL/SQL syntax, normalisation; 15 MCQs. Digital Electronics: Final revision: Boolean simplification, flip-flops; 12 MCQs.",
+   "math": "Formula revision: Integration and Differential Equations; 20 problems.",
+   "sci": "Physics: Numerical practice: Acoustics, Heat, Modern Physics; 20 MCQs.",
+   "source": "E-CO, E-DBMS, E-DE, M-INT, M-DE, P-BITS",
+   "target": "Target: 30 Eng MCQs, 20 Maths problems, 20 Sci MCQs; accuracy 75%+. Rev: 15 min recall of Java + Python; 7-day recall: Python + IoT + Android; error notebook: 5+ mistakes"
+  },
+  {
+   "date": "2027-03-26",
+   "weekday": "Fri",
+   "load": "R",
+   "pdf_page": 34,
+   "week": 15,
+   "phase": "Phase 5 – Final revision and examination readiness",
+   "eng": "Web Technologies: Final revision: tags, CSS, JavaScript, PHP; 12 MCQs. Internet of Things: Final revision: protocols and applications; 10 MCQs. Computer Networks and Cyber Security: Final revision: models, subnetting, security; 10 MCQs. Software Engineering: Final revision: models, testing; 10 MCQs. Big Data and Cloud Computing: Final revision: terms and service models; 10 MCQs. Android Programming: Final revision: life cycle, intents, layouts; 10 MCQs.",
+   "math": "Formula revision: Matrices and Analytical Geometry; 20 problems.",
+   "sci": "Chemistry: Reactions and definitions: Electrochemistry, Water Technology, Corrosion, Polymers, Fuels, Environmental Chemistry; 20 MCQs.",
+   "source": "E-WEB, E-IOT, E-CN, E-SE, E-BD, E-AND, M-MAT, M-GEO, C-BITS",
+   "target": "Target: 30 Eng MCQs, 20 Maths problems, 20 Sci MCQs; accuracy 75%+. Rev: 15 min recall of COM + DBMS + DE; 7-day recall: DS + OS + Java; error notebook: 5+ mistakes"
+  },
+  {
+   "date": "2027-03-27",
+   "weekday": "Sat",
+   "load": "R",
+   "pdf_page": 34,
+   "week": 15,
+   "phase": "Phase 5 – Final revision and examination readiness",
+   "eng": "Engineering (all subjects): Weak-topic correction: re-solve the top 40 Engineering errors; timed 30 MCQs.",
+   "math": "Weak-topic correction: re-solve the top 25 Mathematics errors; timed 20 problems.",
+   "sci": "Physics: Weak-topic correction: top Physics errors; 10 MCQs. Chemistry: Weak-topic correction: top Chemistry errors; 10 MCQs.",
+   "source": "E-MIX, M-BITS, P-BITS, C-BITS",
+   "target": "Target: 30 Eng MCQs, 20 Maths problems, 20 Sci MCQs; accuracy 75%+. Rev: 15 min recall of Web + IoT + CN + SE + BD + Android; 7-day recall: COM + DBMS + CN; error notebook: 5+ mistakes; weekly audit"
+  },
+  {
+   "date": "2027-03-28",
+   "weekday": "Sun",
+   "load": "T",
+   "pdf_page": 34,
+   "week": 15,
+   "phase": "Phase 5 – Final revision and examination readiness",
+   "eng": "TEST DAY – NO NEW SYLLABUS. Full Mock 7 (final rehearsal): 200 questions in 180 minutes (Engineering 100 · Maths 50 · Physics 25 · Chemistry 25). 9:00 AM start. Syllabus covered so far: Engineering: DE, DS, Python, COM, OS, Java, DBMS, CN, Web, SE, BD, Android, IoT; Mathematics: PF, Matrices, Trig, Complex, Geometry, Diff, Integ, DiffEq; Physics: Units, Vectors, Kinematics, WPE, Acoustics, Heat, Modern; Chemistry: Atomic, Bonding, Solutions, Acids-Bases, Electrochem, Water, Corrosion, Polymers, Fuels, Environ. 9:00–12:00 test · 1:00–3:00 PM analysis · 3:00–5:00 PM error correction · 7:00–8:00 PM weekly planning.",
+   "math": null,
+   "sci": null,
+   "source": "T-SYN-C (synthetic mock)",
+   "target": "One sitting. Record score, accuracy and time per section. Rev: update error notebook."
+  },
+  {
+   "date": "2027-03-29",
+   "weekday": "Mon",
+   "load": "L",
+   "pdf_page": 35,
+   "week": 16,
+   "phase": "Phase 5 – Final revision and examination readiness",
+   "eng": "Engineering (all subjects): Error notebook final pass; write the 20 rules to recall in the exam hall; 20 easy MCQs.",
+   "math": "Formula notebook final read; the 10 formulae you tend to forget; 15 easy problems.",
+   "sci": "Physics: Formula sheet final read; 10 easy MCQs. Chemistry: Definitions, reactions and polymer flashcards; 10 easy MCQs.",
+   "source": "E-MIX, M-BITS, P-BITS, C-BITS",
+   "target": "Target: 20 Eng MCQs, 15 Maths problems, 15 Sci MCQs; accuracy 75%+. Rev: 15 min recall of all Engineering; 7-day recall: Web + Python + IoT; error notebook: 5+ mistakes"
+  },
+  {
+   "date": "2027-03-30",
+   "weekday": "Tue",
+   "load": "L",
+   "pdf_page": 35,
+   "week": 16,
+   "phase": "Phase 5 – Final revision and examination readiness",
+   "eng": "Engineering (all subjects): Expected MCQs only (no new topic): top 100 across Data Structures, OS, Java, COM, DBMS, Python, IoT; study traps and shortcuts.",
+   "math": "Expected problems only: top 50 across the four high-weight units; no new topic.",
+   "sci": "Physics: Expected MCQs: top 25 plus the one-page formula sheet. Chemistry: Expected MCQs: top 25 plus reactions sheet.",
+   "source": "E-MIX, M-BITS, P-BITS, C-BITS",
+   "target": "Target: 20 Eng MCQs, 15 Maths problems, 15 Sci MCQs; accuracy 75%+. Rev: 15 min recall of all Engineering; 7-day recall: DE + SE + BD + Android; error notebook: 5+ mistakes"
+  },
+  {
+   "date": "2027-03-31",
+   "weekday": "Wed",
+   "load": "L",
+   "pdf_page": 35,
+   "week": 16,
+   "phase": "Phase 5 – Final revision and examination readiness",
+   "eng": "Engineering (all subjects): Light revision: read short notes only; 20 easy MCQs; pack exam materials; no new topic.",
+   "math": "Light revision: formula sheet only; 10 easy problems.",
+   "sci": "Physics: Light revision: formula sheet; 10 easy MCQs. Chemistry: Light revision: flashcards; 10 easy MCQs.",
+   "source": "E-MIX, M-BITS, P-BITS, C-BITS",
+   "target": "Target: 20 Eng MCQs, 15 Maths problems, 15 Sci MCQs; accuracy 75%+. Rev: 15 min recall of all Engineering; 7-day recall: DS + OS; error notebook: 5+ mistakes"
+  }
+ ],
+ "sunday_tests": [
+  {
+   "date": "2026-12-13",
+   "type": "Diagnostic Test 2",
+   "paper": "T-BITS",
+   "qs": 50,
+   "eng": 0,
+   "math": 25,
+   "phy": 12,
+   "chem": 13,
+   "minutes": 60,
+   "coverage": "Diagnostic: Maths, Physics, Chemistry only"
+  },
+  {
+   "date": "2026-12-20",
+   "type": "PYQ Practice 1",
+   "paper": "T-AP18 (real paper)",
+   "qs": 40,
+   "eng": 20,
+   "math": 10,
+   "phy": 5,
+   "chem": 5,
+   "minutes": 40,
+   "coverage": "Engineering: DE, DS (part); Mathematics: PF, Matrices (part); Physics: Units, Vectors (part); Chemistry: Atomic (part)"
+  },
+  {
+   "date": "2026-12-27",
+   "type": "PYQ Practice 2",
+   "paper": "T-AP19 (real paper)",
+   "qs": 60,
+   "eng": 30,
+   "math": 15,
+   "phy": 8,
+   "chem": 7,
+   "minutes": 55,
+   "coverage": "Engineering: DE, DS, Python (part); Mathematics: PF, Matrices, Trig (part); Physics: Units, Vectors (part); Chemistry: Atomic, Bonding"
+  },
+  {
+   "date": "2027-01-03",
+   "type": "PYQ Practice 3",
+   "paper": "T-AP20 (real paper)",
+   "qs": 80,
+   "eng": 40,
+   "math": 20,
+   "phy": 10,
+   "chem": 10,
+   "minutes": 75,
+   "coverage": "Engineering: DE, DS, Python, COM (part); Mathematics: PF, Matrices, Trig (part); Physics: Units, Vectors, Kinematics; Chemistry: Atomic, Bonding, Solutions (part)"
+  },
+  {
+   "date": "2027-01-10",
+   "type": "PYQ Practice 4",
+   "paper": "T-AP21 (real paper)",
+   "qs": 100,
+   "eng": 50,
+   "math": 25,
+   "phy": 13,
+   "chem": 12,
+   "minutes": 90,
+   "coverage": "Engineering: DE, DS, Python, COM; Mathematics: PF, Matrices, Trig, Complex, Geometry (part); Physics: Units, Vectors, Kinematics, WPE (part); Chemistry: Atomic, Bonding, Solutions, Acids-Bases"
+  },
+  {
+   "date": "2027-01-17",
+   "type": "PYQ Practice 5",
+   "paper": "T-AP22 (real paper)",
+   "qs": 100,
+   "eng": 50,
+   "math": 25,
+   "phy": 13,
+   "chem": 12,
+   "minutes": 90,
+   "coverage": "Engineering: DE, DS, Python, COM, OS (part); Mathematics: PF, Matrices, Trig, Complex, Geometry, Diff (part); Physics: Units, Vectors, Kinematics, WPE, Acoustics (part); Chemistry: Atomic, Bonding, Solutions, Acids-Bases, Electrochem (part)"
+  },
+  {
+   "date": "2027-01-24",
+   "type": "PYQ Practice 6",
+   "paper": "T-TS22 (real paper)",
+   "qs": 120,
+   "eng": 60,
+   "math": 30,
+   "phy": 15,
+   "chem": 15,
+   "minutes": 110,
+   "coverage": "Engineering: DE, DS, Python, COM, OS, Java (part); Mathematics: PF, Matrices, Trig, Complex, Geometry, Diff (part); Physics: Units, Vectors, Kinematics, WPE, Acoustics; Chemistry: Atomic, Bonding, Solutions, Acids-Bases, Electrochem, Water (part)"
+  },
+  {
+   "date": "2027-01-31",
+   "type": "PYQ Practice 7",
+   "paper": "T-TS23 (real paper)",
+   "qs": 120,
+   "eng": 60,
+   "math": 30,
+   "phy": 15,
+   "chem": 15,
+   "minutes": 110,
+   "coverage": "Engineering: DE, DS, Python, COM, OS, Java, DBMS (part); Mathematics: PF, Matrices, Trig, Complex, Geometry, Diff, Integ (part); Physics: Units, Vectors, Kinematics, WPE, Acoustics, Heat (part); Chemistry: Atomic, Bonding, Solutions, Acids-Bases, Electrochem, Water, Corrosion (part)"
+  },
+  {
+   "date": "2027-02-07",
+   "type": "PYQ Re-attempt 1 (weak topics)",
+   "paper": "T-AP18, T-AP19, T-AP20 (re-attempt of missed questions)",
+   "qs": 140,
+   "eng": 70,
+   "math": 35,
+   "phy": 18,
+   "chem": 17,
+   "minutes": 125,
+   "coverage": "Engineering: DE, DS, Python, COM, OS, Java, DBMS, CN; Mathematics: PF, Matrices, Trig, Complex, Geometry, Diff, Integ (part); Physics: Units, Vectors, Kinematics, WPE, Acoustics, Heat, Modern (part); Chemistry: Atomic, Bonding, Solutions, Acids-Bases, Electrochem, Water, Corrosion, Polymers (part)"
+  },
+  {
+   "date": "2027-02-14",
+   "type": "PYQ Re-attempt 2 (weak topics)",
+   "paper": "T-AP21, T-AP22, T-TS22, T-TS23 (re-attempt of missed questions)",
+   "qs": 140,
+   "eng": 70,
+   "math": 35,
+   "phy": 18,
+   "chem": 17,
+   "minutes": 125,
+   "coverage": "Engineering: DE, DS, Python, COM, OS, Java, DBMS, CN, Web, SE (part); Mathematics: PF, Matrices, Trig, Complex, Geometry, Diff, Integ, DiffEq (part); Physics: Units, Vectors, Kinematics, WPE, Acoustics, Heat, Modern; Chemistry: Atomic, Bonding, Solutions, Acids-Bases, Electrochem, Water, Corrosion, Polymers, Fuels"
+  },
+  {
+   "date": "2027-02-21",
+   "type": "Mock Practice 1",
+   "paper": "T-SYN-A (synthetic mock)",
+   "qs": 160,
+   "eng": 80,
+   "math": 40,
+   "phy": 20,
+   "chem": 20,
+   "minutes": 145,
+   "coverage": "Engineering: DE, DS, Python, COM, OS, Java, DBMS, CN, Web, SE, BD, Android (part); Mathematics: PF, Matrices, Trig, Complex, Geometry, Diff, Integ, DiffEq; Physics: Units, Vectors, Kinematics, WPE, Acoustics, Heat, Modern; Chemistry: Atomic, Bonding, Solutions, Acids-Bases, Electrochem, Water, Corrosion, Polymers, Fuels, Environ"
+  },
+  {
+   "date": "2027-02-28",
+   "type": "Mock Practice 2 (whole syllabus)",
+   "paper": "T-SYN-B (synthetic mock)",
+   "qs": 180,
+   "eng": 90,
+   "math": 45,
+   "phy": 23,
+   "chem": 22,
+   "minutes": 165,
+   "coverage": "Engineering: DE, DS, Python, COM, OS, Java, DBMS, CN, Web, SE, BD, Android, IoT; Mathematics: PF, Matrices, Trig, Complex, Geometry, Diff, Integ, DiffEq; Physics: Units, Vectors, Kinematics, WPE, Acoustics, Heat, Modern; Chemistry: Atomic, Bonding, Solutions, Acids-Bases, Electrochem, Water, Corrosion, Polymers, Fuels, Environ"
+  },
+  {
+   "date": "2027-03-07",
+   "type": "Full Mock 1",
+   "paper": "T-AP18 (real paper)",
+   "qs": 200,
+   "eng": 100,
+   "math": 50,
+   "phy": 25,
+   "chem": 25,
+   "minutes": 180,
+   "coverage": "Entire syllabus"
+  },
+  {
+   "date": "2027-03-14",
+   "type": "Full Mock 3",
+   "paper": "T-AP20 (real paper)",
+   "qs": 200,
+   "eng": 100,
+   "math": 50,
+   "phy": 25,
+   "chem": 25,
+   "minutes": 180,
+   "coverage": "Entire syllabus"
+  },
+  {
+   "date": "2027-03-21",
+   "type": "Full Mock 5",
+   "paper": "T-AP22 (real paper)",
+   "qs": 200,
+   "eng": 100,
+   "math": 50,
+   "phy": 25,
+   "chem": 25,
+   "minutes": 180,
+   "coverage": "Entire syllabus"
+  },
+  {
+   "date": "2027-03-28",
+   "type": "Full Mock 7 (final rehearsal)",
+   "paper": "T-SYN-C (synthetic mock)",
+   "qs": 200,
+   "eng": 100,
+   "math": 50,
+   "phy": 25,
+   "chem": 25,
+   "minutes": 180,
+   "coverage": "Entire syllabus"
+  }
+ ],
+ "mocks": [
+  {
+   "label": "Full Mock 1",
+   "date": "2027-03-07",
+   "time": "Sun 9:00 AM–12:00 PM",
+   "paper": "T-AP18 (real paper)",
+   "qs_time": "200 Qs / 180 min",
+   "target": "55%+ (110/200)",
+   "after": "Rank the 13 Engineering subjects and 8 Maths topics by marks lost; repair Mon 8 and Tue 9 Mar"
+  },
+  {
+   "label": "Full Mock 2",
+   "date": "2027-03-10",
+   "time": "Wed 6:30–9:30 AM",
+   "paper": "T-AP19 (real paper)",
+   "qs_time": "200 Qs / 180 min",
+   "target": "60%+ (120/200)",
+   "after": "Repair weak topics on 11 and 12 Mar; compare section scores with Mock 1"
+  },
+  {
+   "label": "Full Mock 3",
+   "date": "2027-03-14",
+   "time": "Sun 9:00 AM–12:00 PM",
+   "paper": "T-AP20 (real paper)",
+   "qs_time": "200 Qs / 180 min",
+   "target": "65%+ (130/200)",
+   "after": "Repair on 15 and 16 Mar; check time per section"
+  },
+  {
+   "label": "Full Mock 4",
+   "date": "2027-03-17",
+   "time": "Wed 6:30–9:30 AM",
+   "paper": "T-AP21 (real paper)",
+   "qs_time": "200 Qs / 180 min",
+   "target": "70%+ (140/200)",
+   "after": "Repair on 18 and 19 Mar; fix guessing habits"
+  },
+  {
+   "label": "Full Mock 5",
+   "date": "2027-03-21",
+   "time": "Sun 9:00 AM–12:00 PM",
+   "paper": "T-AP22 (real paper)",
+   "qs_time": "200 Qs / 180 min",
+   "target": "72%+ (145/200)",
+   "after": "Start final-revision plan; top-40 error list"
+  },
+  {
+   "label": "Full Mock 6",
+   "date": "2027-03-24",
+   "time": "Wed 6:30–9:30 AM",
+   "paper": "T-TS22 (real paper)",
+   "qs_time": "200 Qs / 180 min",
+   "target": "75%+ (150/200)",
+   "after": "Light repair on 25–27 Mar; do not start new topics"
+  },
+  {
+   "label": "Full Mock 7 (final rehearsal)",
+   "date": "2027-03-28",
+   "time": "Sun 9:00 AM–12:00 PM",
+   "paper": "T-SYN-C (synthetic mock)",
+   "qs_time": "200 Qs / 180 min",
+   "target": "75–80%+ (150–160/200)",
+   "after": "Rehearsal only; fix the three biggest leaks in the last three light days"
+  }
+ ]
+}

@@ -1,0 +1,8 @@
+import {Router} from "express";import {requireAuth} from "../middleware/auth.js";
+const r=Router();r.use(requireAuth);
+r.get("/subjects",async(req,res,next)=>{try{const {data,error}=await req.supabase!.from("subjects").select("*").order("id");if(error)return res.status(400).json({error:{message:error.message}});res.json({data});}catch(e){next(e);}});
+r.get("/topics",async(req,res,next)=>{try{let q=req.supabase!.from("syllabus_topics").select("*,subjects(id,code,name)").order("id");if(req.query.subjectId)q=q.eq("subject_id",Number(req.query.subjectId));const {data,error}=await q;if(error)return res.status(400).json({error:{message:error.message}});res.json({data});}catch(e){next(e);}});
+r.get("/days",async(req,res,next)=>{try{let q=req.supabase!.from("plan_days").select("*").order("plan_date");if(typeof req.query.from==="string")q=q.gte("plan_date",req.query.from);if(typeof req.query.to==="string")q=q.lte("plan_date",req.query.to);const {data,error}=await q;if(error)return res.status(400).json({error:{message:error.message}});res.json({data});}catch(e){next(e);}});
+r.get("/days/:date/blocks",async(req,res,next)=>{try{const {data,error}=await req.supabase!.from("plan_blocks").select("*").eq("plan_date",req.params.date).order("start_time");if(error)return res.status(400).json({error:{message:error.message}});res.json({data});}catch(e){next(e);}});
+r.get("/tests",async(req,res,next)=>{try{const {data,error}=await req.supabase!.from("test_schedules").select("*").order("test_date");if(error)return res.status(400).json({error:{message:error.message}});res.json({data});}catch(e){next(e);}});
+export default r;

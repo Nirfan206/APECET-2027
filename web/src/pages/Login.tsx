@@ -1,0 +1,42 @@
+import { useState, type FormEvent } from "react";
+import { Navigate, useNavigate } from "react-router-dom";
+import { ArrowRight, GraduationCap } from "lucide-react";
+import { useAuth } from "../state/AuthContext";
+
+export default function Login() {
+  const { user, signIn, signUp, demoMode } = useAuth();
+  const [mode, setMode] = useState<"login"|"signup">("login");
+  const [email,setEmail]=useState(""); const [password,setPassword]=useState(""); const [name,setName]=useState("");
+  const [error,setError]=useState(""); const [busy,setBusy]=useState(false);
+  const navigate=useNavigate();
+  if(user) return <Navigate to="/" replace />;
+  async function submit(e:FormEvent) {
+    e.preventDefault();setError("");setBusy(true);
+    try {
+      if(mode==="login") await signIn(email,password); else await signUp(email,password,name);
+      navigate("/");
+    } catch(err) { setError(err instanceof Error ? err.message : "Authentication failed"); }
+    finally { setBusy(false); }
+  }
+  return <div className="auth-page">
+    <div className="auth-visual">
+      <div className="auth-logo"><GraduationCap size={24}/> ECET 2027</div>
+      <div className="auth-copy"><span className="eyebrow">YOUR NEXT CHAPTER STARTS HERE</span><h1>Prepare with<br/><em>purpose.</em></h1><p>A focused workspace for your AP ECET preparation — plan your day, track progress, and build consistency.</p></div>
+      <div className="auth-visual-footer">PLAN SMARTER · PRACTICE BETTER · IMPROVE DAILY</div>
+    </div>
+    <div className="auth-form-wrap">
+      <form className="auth-form" onSubmit={submit}>
+        <span className="eyebrow">STUDENT WORKSPACE</span>
+        <h2>{mode==="login"?"Welcome back":"Create your account"}</h2>
+        <p className="muted">{mode==="login"?"Sign in to continue your preparation.":"Set up your personal ECET preparation space."}</p>
+        {mode==="signup" && <label>Display name<input value={name} onChange={e=>setName(e.target.value)} required placeholder="Your name"/></label>}
+        <label>Email address<input type="email" value={email} onChange={e=>setEmail(e.target.value)} required placeholder="you@example.com"/></label>
+        <label>Password<input type="password" value={password} onChange={e=>setPassword(e.target.value)} required minLength={8} placeholder="At least 8 characters"/></label>
+        {error && <div className="error-banner">{error}</div>}
+        {demoMode && <div className="info-banner">Preview mode is active. Configure Supabase credentials in `.env` to enable real accounts.</div>}
+        <button className="primary-button full" disabled={busy || demoMode}>{busy?"Please wait":mode==="login"?"Sign in":"Create account"} <ArrowRight size={17}/></button>
+        <div className="auth-switch">{mode==="login"?"New here?":"Already registered?"} <button type="button" onClick={()=>{setMode(mode==="login"?"signup":"login");setError("");}}>{mode==="login"?"Create an account":"Sign in"}</button></div>
+      </form>
+    </div>
+  </div>;
+}

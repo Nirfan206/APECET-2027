@@ -1,0 +1,15 @@
+import { useEffect, useState, type FormEvent } from "react";
+import { NotebookPen, Plus, Search } from "lucide-react";
+import { api } from "../lib/api";
+import { useAuth } from "../state/AuthContext";
+type Note={id:string;notebook:string;title:string|null;body:string|null;created_at:string;starred:boolean};
+export default function Notes(){const {demoMode}=useAuth();const [notes,setNotes]=useState<Note[]>([]);const [title,setTitle]=useState("");const [body,setBody]=useState("");const [kind,setKind]=useState("short");const [query,setQuery]=useState("");const [error,setError]=useState("");
+async function load(){if(demoMode)return;try{setNotes(await api<Note[]>("/personal/notes"));}catch(e){setError(e instanceof Error?e.message:"Unable to load notes");}}
+useEffect(()=>{load();},[demoMode]);
+async function add(e:FormEvent){e.preventDefault();setError("");try{const n=await api<Note>("/personal/notes",{method:"POST",body:JSON.stringify({notebook:kind,title,body})});setNotes(v=>[n,...v]);setTitle("");setBody("");}catch(e){setError(e instanceof Error?e.message:"Unable to save note");}}
+const visible=notes.filter(n=>`${n.title??""} ${n.body??""}`.toLowerCase().includes(query.toLowerCase()));
+return <div className="page-stack"><section className="page-title-row"><div><span className="eyebrow">YOUR PERSONAL KNOWLEDGE BASE</span><h1>Study notes</h1><p className="muted">Capture formulas, short notes, and mistakes worth revisiting.</p></div><div className="date-chip"><NotebookPen size={17}/>Private notebook</div></section>
+{demoMode&&<div className="info-banner">Notes are disabled in preview mode. Configure Supabase to save personal notes.</div>}{error&&<div className="error-banner">{error}</div>}
+<div className="notes-layout"><form className="panel note-form" onSubmit={add}><div className="panel-heading"><div><span className="eyebrow">QUICK CAPTURE</span><h2>New note</h2></div><Plus size={18}/></div><label>Notebook<select value={kind} onChange={e=>setKind(e.target.value)}><option value="short">Short note</option><option value="formula">Formula</option><option value="error">Error log</option></select></label><label>Title<input value={title} onChange={e=>setTitle(e.target.value)} placeholder="e.g. Important formula" required/></label><label>Note<textarea value={body} onChange={e=>setBody(e.target.value)} rows={5} placeholder="Write the key point…" required/></label><button className="primary-button full" disabled={demoMode}>Save note</button></form>
+<div className="panel"><div className="panel-heading"><div><span className="eyebrow">SAVED ITEMS</span><h2>Your notes</h2></div></div><div className="search-box"><Search size={17}/><input value={query} onChange={e=>setQuery(e.target.value)} placeholder="Search notes…"/></div><div className="note-list">{visible.map(n=><article className="note-card" key={n.id}><div><span className="note-tag">{n.notebook}</span><time>{new Date(n.created_at).toLocaleDateString("en-IN")}</time></div><h3>{n.title}</h3><p>{n.body}</p></article>)}{!visible.length&&<div className="empty-state">No notes saved yet.</div>}</div></div></div>
+</div>;}
