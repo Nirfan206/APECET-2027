@@ -81,7 +81,6 @@ export default function Dashboard() {
 
         const [
           days,
-          topics,
           progress,
           tests,
           timetable,
@@ -89,7 +88,6 @@ export default function Dashboard() {
           api<any[]>(
             `/reference/days?from=${today}&to=${today}`
           ),
-          api<any[]>("/reference/topics"),
           api<any[]>("/student/topic-progress"),
           api<any[]>("/reference/tests"),
           api<any[]>(
