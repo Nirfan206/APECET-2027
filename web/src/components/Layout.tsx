@@ -1,5 +1,5 @@
 import { NavLink, Outlet, useNavigate } from "react-router-dom";
-import { BookOpen, CalendarDays, ClipboardCheck, LayoutDashboard, LogOut, NotebookPen, PanelLeftClose, PanelLeftOpen, Timer, GraduationCap } from "lucide-react";
+import { BookOpen, CalendarDays, ClipboardCheck, LayoutDashboard, LogOut, NotebookPen, PanelLeftClose, PanelLeftOpen, GraduationCap } from "lucide-react";
 import { useState } from "react";
 import { useAuth } from "../state/AuthContext";
 
