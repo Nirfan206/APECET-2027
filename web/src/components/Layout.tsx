@@ -1,17 +1,26 @@
 import { NavLink, Outlet, useNavigate } from "react-router-dom";
 import {
-  BookOpen, CalendarDays, ClipboardCheck, LayoutDashboard, LogOut,
-  NotebookPen, PanelLeftClose, PanelLeftOpen, GraduationCap, Menu, X
+  BookOpen, CalendarDays, ClipboardCheck, LayoutDashboard, LogOut, NotebookPen, PanelLeftClose, PanelLeftOpen, GraduationCap, Menu, X,
+  Timer, ListChecks, Repeat, LineChart, Bell, Settings as SettingsIcon, Sun, Moon
 } from "lucide-react";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { useAuth } from "../state/AuthContext";
+import { api, clearApiCache } from "../lib/api";
+import { useInterval } from "../lib/hooks";
+import { setTheme } from "../state/theme";
 
 const links = [
   { to: "/", label: "Overview", icon: LayoutDashboard, end: true },
   { to: "/timetable", label: "Study planner", icon: CalendarDays },
   { to: "/syllabus", label: "Syllabus", icon: BookOpen },
   { to: "/tests", label: "Tests & mocks", icon: ClipboardCheck },
+  { to: "/study", label: "Study timer", icon: Timer },
+  { to: "/practice", label: "MCQ practice", icon: ListChecks },
+  { to: "/revision", label: "Revision", icon: Repeat },
   { to: "/notes", label: "My notes", icon: NotebookPen },
+  { to: "/analytics", label: "Analytics", icon: LineChart },
+  { to: "/alarms", label: "Alarms", icon: Bell },
+  { to: "/settings", label: "Settings", icon: SettingsIcon },
 ];
 
 export default function Layout() {
@@ -19,6 +28,12 @@ export default function Layout() {
   const [mobileOpen, setMobileOpen] = useState(false);
   const { signOut, user } = useAuth();
   const navigate = useNavigate();
+  const [unread, setUnread] = useState(0);
+  const [dark, setDark] = useState(() => document.documentElement.getAttribute("data-theme") !== "light");
+  const loadUnread = () => { clearApiCache("/personal/notifications/unread-count"); api<{ count: number }>("/personal/notifications/unread-count").then((r) => setUnread(r.count)).catch(() => {}); };
+  useEffect(loadUnread, []);
+  useInterval(loadUnread, 60_000);
+  function flipTheme() { const next = dark ? "light" : "dark"; setTheme(next); setDark(!dark); api("/personal/settings", { method: "PATCH", body: JSON.stringify({ theme: next }) }).catch(() => {}); }
 
   async function logout() {
     await signOut();
@@ -64,7 +79,7 @@ export default function Layout() {
             <button className="mobile-menu" aria-label="Open navigation" onClick={() => setMobileOpen(true)}><Menu size={20}/></button>
             <div><span className="topbar-kicker">YOUR PREPARATION, ORGANIZED</span><div className="topbar-title">AP ECET 2027</div></div>
           </div>
-          <div className="topbar-right"><span className="live-dot"/><span>Study workspace</span><span className="topbar-divider"/><span className="topbar-date">{new Intl.DateTimeFormat("en-IN",{timeZone:"Asia/Kolkata",weekday:"short",day:"2-digit",month:"short"}).format(new Date())}</span></div>
+          <div className="topbar-right"><button className="icon-button" onClick={flipTheme} aria-label={dark ? "Switch to light theme" : "Switch to dark theme"} title="Toggle theme">{dark ? <Sun size={16}/> : <Moon size={16}/>}</button><button className="icon-button" style={{ position: "relative" }} onClick={() => navigate("/alarms")} aria-label={`Notifications${unread ? `, ${unread} unread` : ""}`}><Bell size={16}/>{unread > 0 && <span className="badge">{unread > 9 ? "9+" : unread}</span>}</button><span className="topbar-divider"/><span className="live-dot"/><span>Study workspace</span><span className="topbar-divider"/><span className="topbar-date">{new Intl.DateTimeFormat("en-IN",{timeZone:"Asia/Kolkata",weekday:"short",day:"2-digit",month:"short"}).format(new Date())}</span></div>
         </header>
         <div className="page-content"><Outlet /></div>
       </main>

@@ -5,7 +5,7 @@ import { useAuth } from "../state/AuthContext";
 
 export default function Login() {
   const { user, signIn, signUp, supabaseConfigured } = useAuth();
-  const [mode, setMode] = useState<"login" | "signup">("login");
+  const [mode, setMode] = useState<"login" | "signup">(() => (new URLSearchParams(window.location.search).get("mode") === "signup" ? "signup" : "login"));
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
   const [name, setName] = useState("");
@@ -95,6 +95,7 @@ export default function Login() {
             <ArrowRight size={17} />
           </button>
 
+          {mode === "login" && <div className="auth-switch"><a href="/forgot-password" style={{ color: "#aebaff", fontWeight: 700 }}>Forgot your password?</a></div>}
           <div className="auth-switch">
             {mode === "login" ? "New here?" : "Already registered?"}{" "}
             <button

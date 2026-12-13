@@ -21,6 +21,29 @@ export function clearApiCache(prefix?: string) {
   }
 }
 
+export async function apiMeta<T>(path: string): Promise<{ data: T; meta?: Meta }> {
+  const key = `meta:${path}`;
+  const cached = cache.get(key);
+  if (cached && cached.expires > Date.now()) return cached.value as { data: T; meta?: Meta };
+  const pending = inFlight.get(key);
+  if (pending) return pending as Promise<{ data: T; meta?: Meta }>;
+  const request = (async () => {
+    const { data: s } = (await supabase?.auth.getSession()) ?? { data: { session: null } };
+    let response: Response;
+    try {
+      response = await fetch(`${config.apiBaseUrl}${path}`, { headers: s.session?.access_token ? { Authorization: `Bearer ${s.session.access_token}` } : {}, signal: AbortSignal.timeout(15_000) });
+    } catch { throw new Error("Unable to reach the AP ECET server. Check your connection and try again."); }
+    const payload = await response.json().catch(() => ({}));
+    if (!response.ok) throw new Error(payload?.error?.message ?? `Request failed (${response.status})`);
+    const result = { data: payload.data as T, meta: payload.meta as Meta | undefined };
+    cache.set(key, { expires: Date.now() + CACHE_TTL, value: result });
+    return result;
+  })();
+  inFlight.set(key, request);
+  try { return await request; } finally { inFlight.delete(key); }
+}
+export type Meta = { page: number; limit: number; total: number; totalPages: number };
+
 export async function api<T>(path: string, options: ApiOptions = {}): Promise<T> {
   const method = (options.method ?? "GET").toUpperCase();
   const key = cacheKey(path);

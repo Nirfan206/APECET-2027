@@ -1,2 +1,3 @@
-import { defineConfig } from 'vitest/config';
-export default defineConfig({ test: { environment: 'node', testTimeout: 30000, hookTimeout: 120000, globalSetup: [], include: ['tests/**/*.test.ts'] } });
+import { defineConfig } from "vitest/config";
+// Unit tests only (no database, no network).
+export default defineConfig({ test: { environment: "node", include: ["tests/unit/**/*.test.ts", "tests/smoke.test.ts"] } });

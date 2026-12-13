@@ -11,6 +11,7 @@ import {
 } from "lucide-react";
 import { Link } from "react-router-dom";
 import { api } from "../lib/api";
+import { todayISO } from "../lib/format";
 import { useAuth } from "../state/AuthContext";
 
 type TodayEntry = {
@@ -48,12 +49,7 @@ function prettyTime(time: string | null) {
 }
 
 function getTodayDate() {
-  const now = new Date();
-  const year = now.getFullYear();
-  const month = String(now.getMonth() + 1).padStart(2, "0");
-  const day = String(now.getDate()).padStart(2, "0");
-
-  return `${year}-${month}-${day}`;
+  return todayISO(); // student's date in IST, not the browser's local date
 }
 
 export default function Dashboard() {
@@ -111,7 +107,7 @@ export default function Dashboard() {
           const day = days[0];
 
           const blocks = await api<any[]>(
-            `/reference/days/${day.id}/blocks`
+            `/reference/days/${day.plan_date}/blocks`
           );
 
           todayEntries = (blocks ?? []).map(

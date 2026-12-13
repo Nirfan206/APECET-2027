@@ -1,0 +1,28 @@
+# Reference only. Your existing Render services keep working with their dashboard settings; use this if you ever recreate them.
+services:
+  - type: web
+    name: ecet2027-api
+    runtime: node
+    rootDir: apps/api
+    buildCommand: npm ci && npm run build
+    startCommand: npm start
+    healthCheckPath: /health
+    envVars:
+      - { key: NODE_ENV, value: production }
+      - { key: TZ, value: Asia/Kolkata }
+      - { key: FRONTEND_URL, sync: false }        # e.g. https://your-frontend.onrender.com (comma-separate several origins)
+      - { key: SUPABASE_URL, sync: false }
+      - { key: SUPABASE_ANON_KEY, sync: false }
+      - { key: SUPABASE_SERVICE_ROLE_KEY, sync: false }   # optional today: no endpoint requires it
+  - type: web
+    name: ecet2027-web
+    runtime: static
+    rootDir: web
+    buildCommand: npm ci && npm run build
+    staticPublishPath: dist
+    routes:
+      - { type: rewrite, source: /*, destination: /index.html }   # REQUIRED so /study, /tests ... survive a browser refresh
+    envVars:
+      - { key: VITE_SUPABASE_URL, sync: false }
+      - { key: VITE_SUPABASE_ANON_KEY, sync: false }
+      - { key: VITE_API_BASE_URL, sync: false }   # https://your-api.onrender.com/api/v1
